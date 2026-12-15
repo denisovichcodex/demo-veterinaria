@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veterinaria Huellitas — Huánuco (demo)</title>
+<meta name="description" content="Página de demostración de una veterinaria en Huánuco, hecha por Denis Tumbay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;color:#1F2A37;background:#FFFDF8}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.demo-bar{background:#1F2A37;color:#fff;font-size:14px;text-align:center;padding:8px 16px}
+.demo-bar a{color:#FFD27A;font-weight:700}
+header{position:sticky;top:0;z-index:20;background:rgba(255,253,248,.95);backdrop-filter:blur(6px);border-bottom:1px solid #F0E8D8}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;text-decoration:none}
+.logo svg{width:40px;height:40px}
+.links{display:flex;gap:22px;font-weight:600;font-size:15px}
+.links a{text-decoration:none}.links a:hover{color:#E8743B}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:800;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.btn-o{background:#E8743B;color:#fff}.btn-o:hover{background:#D0622C}
+.btn-g{background:#1E7A5A;color:#fff}.btn-g:hover{background:#17634A}
+.btn-w{background:#fff;color:#1F2A37;border:2px solid #1F2A37}
+.hero{padding:56px 0 64px;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.hero-t{flex:1 1 480px}
+.pill{display:inline-block;background:#FFE9D6;color:#B5521F;font-weight:800;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:16px}
+h1{font-size:50px;line-height:1.08;margin:0 0 18px;font-weight:800}
+h1 span{color:#E8743B}
+.lead{font-size:19px;line-height:1.6;color:#4B5563;margin:0 0 28px;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:34px}
+.stats b{display:block;font-size:28px;color:#1E7A5A}
+.stats span{font-size:14px;color:#6B7280}
+.hero-art{flex:1 1 360px;max-width:460px;margin:0 auto}
+.urg{background:#C2410C;color:#fff}
+.urg .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:20px 22px}
+.urg strong{font-size:20px}
+.urg a{background:#fff;color:#C2410C}
+section{padding:72px 0}
+.tint{background:#F4F9F6}
+.h2{font-size:36px;margin:0 0 10px;font-weight:800}
+.sub{color:#6B7280;font-size:17px;margin:0 0 40px;max-width:620px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#fff;border:1px solid #EFE7D6;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.ico{width:52px;height:52px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:26px;background:#FFE9D6}
+.card h3{margin:4px 0 0;font-size:20px}
+.card p{margin:0;color:#4B5563;line-height:1.55;font-size:15px}
+.price{margin-top:auto;font-weight:800;color:#1E7A5A}
+.why{display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.why-l{flex:1 1 420px}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.check li{display:flex;gap:12px;font-size:17px;line-height:1.5}
+.check li:before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:#1E7A5A;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800}
+.team{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.vet{background:#fff;border-radius:20px;padding:24px;text-align:center;border:1px solid #EFE7D6}
+.av{width:96px;height:96px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:800;color:#fff}
+.vet h3{margin:0 0 4px;font-size:19px}.vet p{margin:0;color:#6B7280;font-size:15px}
+.book{display:flex;flex-wrap:wrap;gap:40px}
+.book-l{flex:1 1 360px}
+form{flex:1 1 420px;background:#fff;border:1px solid #EFE7D6;border-radius:24px;padding:28px;display:grid;gap:14px}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #E2D9C6;border-radius:12px;background:#FFFDF8}
+input:focus,select:focus,textarea:focus{outline:none;border-color:#E8743B}
+.row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.note{font-size:13px;color:#6B7280;margin:0}
+.info{display:grid;gap:16px;margin-top:24px}
+.info div{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5}
+.info b{display:block}
+.map{width:100%;height:300px;border:0;border-radius:20px;margin-top:28px}
+details{background:#fff;border:1px solid #EFE7D6;border-radius:16px;padding:18px 22px;margin-bottom:12px}
+summary{font-weight:800;font-size:17px;cursor:pointer}
+details p{color:#4B5563;line-height:1.6;margin:12px 0 0}
+footer{background:#1F2A37;color:#C9D1DB;padding:44px 0 28px;font-size:15px}
+footer .cols{display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between}
+footer h4{color:#fff;margin:0 0 10px;font-size:17px}
+.credit{border-top:1px solid #374151;margin-top:30px;padding-top:18px;font-size:14px;text-align:center}
+.credit a{color:#FFD27A;font-weight:700}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:760px){.links{display:none}h1{font-size:36px}.h2{font-size:28px}.row{grid-template-columns:1fr}section{padding:52px 0}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Esta es una <b>página de demostración</b> con un negocio inventado. ¿Quieres una así para tu veterinaria? <a href="https://denis-tumbay-web.vercel.app">Habla con Denis Tumbay</a></div>
+
+<header>
+<div class="wrap nav">
+<a class="logo" href="#">
+<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#E8743B"/><g fill="#fff"><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="28" r="5"/><circle cx="27" cy="20" r="5"/><circle cx="37" cy="20" r="5"/><circle cx="45" cy="28" r="5"/></g></svg>
+Huellitas</a>
+<nav class="links"><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#citas">Citas</a><a href="#ubicacion">Ubicación</a></nav>
+<a class="btn btn-o" href="#citas">Reservar cita</a>
+</div>
+</header>
+
+<div class="wrap hero">
+<div class="hero-t">
+<span class="pill">🐾 Veterinaria en Huánuco</span>
+<h1>Cuidamos a tu mascota como <span>parte de la familia</span></h1>
+<p class="lead">Consultas, vacunas, cirugías y urgencias con veterinarios que aman lo que hacen. Reserva tu cita en 1 minuto por WhatsApp.</p>
+<div class="cta">
+<a class="btn btn-o" href="#citas">Reservar cita</a>
+<a class="btn btn-w" href="#servicios">Ver servicios y precios</a>
+</div>
+<div class="stats">
+<div><b>+3,000</b><span>mascotas atendidas</span></div>
+<div><b>8 años</b><span>en Huánuco</span></div>
+<div><b>24 h</b><span>urgencias</span></div>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 460 420">
+<circle cx="230" cy="215" r="190" fill="#FFE9D6"/>
+<circle cx="360" cy="90" r="34" fill="#BFE3D3"/>
+<circle cx="82" cy="330" r="24" fill="#BFE3D3"/>
+<!-- perro -->
+<g>
+<ellipse cx="185" cy="330" rx="95" ry="62" fill="#C98A52"/>
+<circle cx="185" cy="205" r="80" fill="#D99A60"/>
+<ellipse cx="118" cy="190" rx="28" ry="58" fill="#8A5A33" transform="rotate(18 118 190)"/>
+<ellipse cx="252" cy="190" rx="28" ry="58" fill="#8A5A33" transform="rotate(-18 252 190)"/>
+<ellipse cx="185" cy="245" rx="42" ry="32" fill="#F3D1AE"/>
+<ellipse cx="185" cy="230" rx="15" ry="11" fill="#2B2B2B"/>
+<circle cx="157" cy="192" r="9" fill="#2B2B2B"/><circle cx="213" cy="192" r="9" fill="#2B2B2B"/>
+<circle cx="160" cy="189" r="3" fill="#fff"/><circle cx="216" cy="189" r="3" fill="#fff"/>
+<path d="M170 258 Q185 272 200 258" stroke="#2B2B2B" stroke-width="4" fill="none" stroke-linecap="round"/>
+<rect x="140" y="282" width="90" height="16" rx="8" fill="#1E7A5A"/>
+<circle cx="185" cy="306" r="11" fill="#FFD27A"/>
+</g>
+<!-- gato -->
+<g>
+<ellipse cx="335" cy="345" rx="62" ry="44" fill="#6B7280"/>
+<circle cx="335" cy="262" r="56" fill="#7C8592"/>
+<polygon points="290,232 298,180 330,214" fill="#7C8592"/>
+<polygon points="380,232 372,180 340,214" fill="#7C8592"/>
+<polygon points="298,226 302,196 320,216" fill="#F4B8C4"/>
+<polygon points="372,226 368,196 350,216" fill="#F4B8C4"/>
+<ellipse cx="315" cy="262" rx="8" ry="10" fill="#1E7A5A"/><ellipse cx="355" cy="262" rx="8" ry="10" fill="#1E7A5A"/>
+<ellipse cx="315" cy="262" rx="3" ry="8" fill="#1F2A37"/><ellipse cx="355" cy="262" rx="3" ry="8" fill="#1F2A37"/>
+<polygon points="330,282 340,282 335,289" fill="#F4B8C4"/>
+<path d="M335 289 Q328 297 320 293 M335 289 Q342 297 350 293" stroke="#1F2A37" stroke-width="3" fill="none" stroke-linecap="round"/>
+</g>
+<!-- corazón -->
+<path d="M405 165 c0-14 20-18 24-4 c4-14 24-10 24 4 c0 18-24 30-24 30 s-24-12-24-30z" fill="#E8743B"/>
+</svg>
+</div>
+</div>
+
+<div class="urg">
+<div class="wrap">
+<div><strong>🚨 ¿Urgencia con tu mascota?</strong><br>Atendemos emergencias las 24 horas, todos los días.</div>
+<a class="btn" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">Escribir a urgencias</a>
+</div>
+</div>
+
+<section id="servicios">
+<div class="wrap">
+<h2 class="h2">Nuestros servicios</h2>
+<p class="sub">Todo lo que tu mascota necesita, en un solo lugar. Precios referenciales; el precio final depende del tamaño y estado de tu mascota.</p>
+<div class="grid">
+<div class="card"><div class="ico">🩺</div><h3>Consulta general</h3><p>Revisión completa, diagnóstico y tratamiento para perros y gatos.</p><div class="price">Desde S/ 40</div></div>
+<div class="card"><div class="ico">💉</div><h3>Vacunas</h3><p>Calendario completo de vacunación y carné de tu mascota.</p><div class="price">Desde S/ 35</div></div>
+<div class="card"><div class="ico">🪱</div><h3>Desparasitación</h3><p>Interna y externa, con productos de calidad y control de peso.</p><div class="price">Desde S/ 20</div></div>
+<div class="card"><div class="ico">🏥</div><h3>Cirugías</h3><p>Esterilizaciones y cirugías con anestesia segura y monitoreo.</p><div class="price">Desde S/ 180</div></div>
+<div class="card"><div class="ico">🛁</div><h3>Baño y peluquería</h3><p>Baño medicado, corte de pelo y uñas. Tu mascota sale feliz y limpia.</p><div class="price">Desde S/ 30</div></div>
+<div class="card"><div class="ico">💊</div><h3>Farmacia y alimentos</h3><p>Medicamentos, alimentos balanceados y accesorios.</p><div class="price">Consulta stock</div></div>
+</div>
+</div>
+</section>
+
+<section class="tint">
+<div class="wrap why">
+<div class="why-l">
+<h2 class="h2">¿Por qué elegir Huellitas?</h2>
+<p class="sub" style="margin-bottom:28px">Sabemos que tu mascota es familia. Por eso la tratamos con paciencia, cariño y conocimiento.</p>
+<ul class="check">
+<li>Veterinarios colegiados con experiencia en perros y gatos.</li>
+<li>Reservas por WhatsApp, sin colas ni esperas largas.</li>
+<li>Recordatorios de vacunas para que no se te pase ninguna fecha.</li>
+<li>Urgencias las 24 horas, todos los días del año.</li>
+</ul>
+</div>
+<div style="flex:1 1 320px;display:grid;gap:16px">
+<div class="card" style="flex-direction:row;align-items:center;gap:16px"><div class="ico" style="background:#D8F0E5">⏱️</div><div><h3 style="margin:0">Atención rápida</h3><p>Te atendemos a la hora de tu cita.</p></div></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:16px"><div class="ico" style="background:#D8F0E5">📲</div><div><h3 style="margin:0">Seguimiento</h3><p>Te escribimos para saber cómo sigue tu mascota.</p></div></div>
+<div class="card" style="flex-direction:row;align-items:center;gap:16px"><div class="ico" style="background:#D8F0E5">💳</div><div><h3 style="margin:0">Paga como quieras</h3><p>Efectivo, Yape, Plin o tarjeta.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="equipo">
+<div class="wrap">
+<h2 class="h2">Nuestro equipo</h2>
+<p class="sub">Profesionales que cuidan a tu mascota como si fuera suya.</p>
+<div class="team">
+<div class="vet"><div class="av" style="background:#E8743B">MR</div><h3>Dra. María Rojas</h3><p>Medicina general y vacunas</p></div>
+<div class="vet"><div class="av" style="background:#1E7A5A">CS</div><h3>Dr. Carlos Soto</h3><p>Cirugía y urgencias</p></div>
+<div class="vet"><div class="av" style="background:#6B7280">LP</div><h3>Lucía Paredes</h3><p>Baño y peluquería</p></div>
+</div>
+</div>
+</section>
+
+<section id="citas" class="tint">
+<div class="wrap book">
+<div class="book-l">
+<h2 class="h2">Reserva tu cita</h2>
+<p class="sub">Llena estos datos y se abrirá WhatsApp con tu mensaje listo para enviar. Te confirmamos en minutos.</p>
+<div class="info" id="ubicacion">
+<div>📍<span><b>Dirección</b>Jr. Ejemplo 123, Huánuco (dirección de muestra)</span></div>
+<div>🕘<span><b>Horario</b>Lunes a sábado: 9:00 a. m. – 8:00 p. m.<br>Domingos: 9:00 a. m. – 1:00 p. m.<br>Urgencias: 24 horas</span></div>
+<div>📞<span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
+</div>
+</div>
+<form id="f">
+<div class="row">
+<label>Tu nombre<input name="n" required placeholder="Ej.: Ana"></label>
+<label>Nombre de tu mascota<input name="m" required placeholder="Ej.: Toby"></label>
+</div>
+<div class="row">
+<label>Tipo<select name="t"><option>Perro</option><option>Gato</option><option>Otro</option></select></label>
+<label>Servicio<select name="s"><option>Consulta general</option><option>Vacunas</option><option>Desparasitación</option><option>Cirugía</option><option>Baño y peluquería</option></select></label>
+</div>
+<div class="row">
+<label>Día<input type="date" name="d" required></label>
+<label>Turno<select name="h"><option>Mañana</option><option>Tarde</option><option>Noche</option></select></label>
+</div>
+<label>Comentario (opcional)<textarea name="c" rows="3" placeholder="Ej.: no quiere comer desde ayer"></textarea></label>
+<button class="btn btn-g" type="submit" style="justify-content:center">Enviar por WhatsApp</button>
+<p class="note">Demo: el mensaje llega a Denis Tumbay, el creador de esta página.</p>
+</form>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2 class="h2">Preguntas frecuentes</h2>
+<p class="sub">Lo que más nos preguntan los dueños de mascotas.</p>
+<details><summary>¿Necesito cita o puedo ir sin reservar?</summary><p>Puedes venir sin cita, pero con reserva te atendemos sin esperar. Las urgencias se atienden siempre, a cualquier hora.</p></details>
+<details><summary>¿Cada cuánto debo vacunar a mi mascota?</summary><p>Depende de la edad. Los cachorros necesitan varias dosis en sus primeros meses y luego refuerzos anuales. En la consulta te damos su calendario.</p></details>
+<details><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo, Yape, Plin y tarjetas de débito o crédito.</p></details>
+<details><summary>¿Atienden animales que no sean perros o gatos?</summary><p>Atendemos principalmente perros y gatos. Para otras mascotas, escríbenos por WhatsApp y te orientamos.</p></details>
+<iframe class="map" loading="lazy" title="Mapa de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&output=embed"></iframe>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div><h4>🐾 Huellitas</h4>Veterinaria en Huánuco.<br>Cuidamos a tu mascota como familia.</div>
+<div><h4>Horario</h4>Lun–Sáb: 9 a. m. – 8 p. m.<br>Dom: 9 a. m. – 1 p. m.<br>Urgencias 24 h</div>
+<div><h4>Contacto</h4>Jr. Ejemplo 123, Huánuco<br>WhatsApp 999 999 999</div>
+</div>
+<div class="credit">Página de demostración con un negocio inventado. Diseñada por <a href="https://denis-tumbay-web.vercel.app">Denis Tumbay</a> · Páginas web para negocios de Huánuco</div>
+</div>
+</footer>
+
+<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">
+<svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var d=new FormData(this);
+var msg='Hola Huellitas 🐾, quiero reservar una cita.%0A'+
+'*Nombre:* '+encodeURIComponent(d.get('n'))+'%0A'+
+'*Mascota:* '+encodeURIComponent(d.get('m'))+' ('+encodeURIComponent(d.get('t'))+')%0A'+
+'*Servicio:* '+encodeURIComponent(d.get('s'))+'%0A'+
+'*Día:* '+encodeURIComponent(d.get('d'))+' — '+encodeURIComponent(d.get('h'))+
+(d.get('c')?'%0A*Comentario:* '+encodeURIComponent(d.get('c')):'')+
+'%0A%0A(Mensaje enviado desde la demo de Denis Tumbay)';
+window.open('https://wa.me/51900202072?text='+msg,'_blank');
+});
+var t=new Date();document.querySelector('input[type=date]').min=t.toISOString().slice(0,10);
+</script>
+</body>
+</html>
