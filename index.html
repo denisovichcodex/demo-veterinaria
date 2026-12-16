@@ -447,7 +447,7 @@ function bonita(s){var p=s.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);return dia
 document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();
 var d=new FormData(this);
-var msg='Hola Huellitas 🐾, quiero reservar una cita.\n'+
+var msg='Hola Huellitas, quiero reservar una cita.\n'+
 '*Nombre:* '+d.get('n')+'\n'+
 '*Mascota:* '+d.get('m')+' ('+d.get('t')+')\n'+
 '*Servicio:* '+d.get('s')+'\n'+
