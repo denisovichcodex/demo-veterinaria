@@ -6,7 +6,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Veterinaria Huellitas — Huánuco (demo)</title>
-<meta name="description" content="Página de demostración de una veterinaria en Huánuco, hecha por nuByte, agencia digital.">
+<meta name="description" content="Veterinaria Huellitas en Huánuco: consultas, vacunas, cirugías y peluquería para tu mascota. Página de demostración hecha por nuByte, agencia digital.">
+<link rel="canonical" href="https://huellitas-demo.vercel.app/">
 <meta property="og:title" content="Veterinaria Huellitas — Huánuco">
 <meta property="og:description" content="Cuidamos a tu mascota como parte de la familia. Reserva tu cita por WhatsApp.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1200&q=75">
@@ -209,6 +210,9 @@ section{padding:64px 0}
 @media(max-width:900px){.vet{display:flex;align-items:center;text-align:left}.vet .av{height:auto;background:none;padding:20px 0 20px 20px}.vet .av div{width:72px;height:72px;margin:0;border:0;font-size:24px}.vet .bd{padding:18px 20px}.vet .tags{justify-content:flex-start}}
 @media(max-width:520px){.counters{gap:8px}.counters div{padding:14px 6px}.counters b{font-size:24px}.counters span{font-size:12px}.row{grid-template-columns:1fr}.nav .btn{padding:11px 16px;font-size:14px}}
 .wrap>*,.wrap>*>*{min-width:0}
+/* zonas táctiles de al menos 44 px */
+@media(max-width:420px){h1{font-size:34px}}
+.btn,.logo{min-height:44px}.chips label,.sos,.s .pr a{display:inline-flex;align-items:center;min-height:44px}
 .vet .av div{overflow:hidden}.vet .av img{width:100%;height:100%;object-fit:cover}
 </style>
 </head>
@@ -218,7 +222,7 @@ section{padding:64px 0}
 
 <header id="hd">
 <div class="wrap nav">
-<a class="logo" href="#">
+<a class="logo" href="/" aria-label="Huellitas, ir al inicio">
 <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#E8743B"/><g fill="#fff"><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="28" r="5"/><circle cx="27" cy="20" r="5"/><circle cx="37" cy="20" r="5"/><circle cx="45" cy="28" r="5"/></g></svg>
 Huellitas</a>
 <nav class="links"><a href="#servicios">Servicios</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#opiniones">Opiniones</a><a href="#citas">Citas</a></nav>
@@ -238,9 +242,9 @@ Huellitas</a>
 </div>
 <div class="proof rv d3">
 <div class="faces">
-<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=120&h=120&fit=crop&q=70" alt="">
-<img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?w=120&h=120&fit=crop&q=70" alt="">
-<img src="https://images.unsplash.com/photo-1765382119933-77efd0ee2921?w=120&h=120&fit=crop&q=70" alt="">
+<img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=120&h=120&fit=crop&q=70" alt="Gato atendido en Huellitas">
+<img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?w=120&h=120&fit=crop&q=70" alt="Perro atendido en Huellitas">
+<img src="https://images.unsplash.com/photo-1765382119933-77efd0ee2921?w=120&h=120&fit=crop&q=70" alt="Mascotas atendidas en Huellitas">
 </div>
 <div><span class="stars">★★★★★</span><b>+3,000 mascotas atendidas</b><small>Familias de todo Huánuco confían en nosotros</small></div>
 </div>
@@ -316,9 +320,9 @@ Huellitas</a>
 <p class="sub rv d2">Profesionales que cuidan a tu mascota como si fuera suya.</p>
 </div>
 <div class="team">
-<div class="vet rv"><div class="av"><div style="background:#E8743B"><img loading="lazy" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div></div><div class="bd"><h3>Dra. María Rojas</h3><p>Médica veterinaria · CMVP 0000</p><div class="tags"><span>Medicina general</span><span>Vacunas</span></div></div></div>
-<div class="vet rv d1"><div class="av"><div style="background:#1E7A5A"><img loading="lazy" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div></div><div class="bd"><h3>Dr. Carlos Soto</h3><p>Médico veterinario · CMVP 0000</p><div class="tags"><span>Cirugía</span><span>Urgencias</span></div></div></div>
-<div class="vet rv d2"><div class="av"><div style="background:#6B7280"><img loading="lazy" src="https://images.unsplash.com/photo-1528846104175-4fd300ee59da?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div></div><div class="bd"><h3>Luis Paredes</h3><p>Groomer certificado</p><div class="tags"><span>Baño</span><span>Peluquería</span></div></div></div>
+<div class="vet rv"><div class="av"><div style="background:#E8743B"><img loading="lazy" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto de la Dra. María Rojas"></div></div><div class="bd"><h3>Dra. María Rojas</h3><p>Médica veterinaria · CMVP 0000</p><div class="tags"><span>Medicina general</span><span>Vacunas</span></div></div></div>
+<div class="vet rv d1"><div class="av"><div style="background:#1E7A5A"><img loading="lazy" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto del Dr. Carlos Soto"></div></div><div class="bd"><h3>Dr. Carlos Soto</h3><p>Médico veterinario · CMVP 0000</p><div class="tags"><span>Cirugía</span><span>Urgencias</span></div></div></div>
+<div class="vet rv d2"><div class="av"><div style="background:#6B7280"><img loading="lazy" src="https://images.unsplash.com/photo-1528846104175-4fd300ee59da?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto de Luis Paredes, groomer"></div></div><div class="bd"><h3>Luis Paredes</h3><p>Groomer certificado</p><div class="tags"><span>Baño</span><span>Peluquería</span></div></div></div>
 </div>
 </div>
 </section>
@@ -399,7 +403,7 @@ Huellitas</a>
 
 <div class="wrap" style="margin-top:88px">
 <div class="final rv">
-<img loading="lazy" src="https://images.unsplash.com/photo-1782022491533-267c13b410bf?w=1400&q=70" alt="">
+<img loading="lazy" src="https://images.unsplash.com/photo-1782022491533-267c13b410bf?w=1100&q=55" alt="Mascota feliz después de su chequeo">
 <div class="in"><h2>Tu mascota merece lo mejor</h2><p>Reserva hoy su chequeo y te recordamos sus próximas vacunas.</p><a class="btn btn-o" href="#citas">Reservar cita</a></div>
 </div>
 </div>
@@ -452,7 +456,7 @@ var msg='Hola Huellitas 🐾, quiero reservar una cita.\n'+
 '\n\n(Mensaje enviado desde la demo de nuByte)';
 window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
 });
-document.querySelector('input[type=date]').min=new Date().toISOString().slice(0,10);
+var hoy=new Date();document.querySelector('input[type=date]').min=hoy.getFullYear()+'-'+('0'+(hoy.getMonth()+1)).slice(-2)+'-'+('0'+hoy.getDate()).slice(-2);
 </script>
 <script>
 if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
