@@ -8,14 +8,26 @@
 <title>Veterinaria Huellitas — Huánuco (demo)</title>
 <meta name="description" content="Veterinaria Huellitas en Huánuco: consultas, vacunas, cirugías y peluquería para tu mascota. Página de demostración hecha por nuByte, agencia digital.">
 <link rel="canonical" href="https://huellitas-demo.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Veterinaria Huellitas">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="https://huellitas-demo.vercel.app/">
 <meta property="og:title" content="Veterinaria Huellitas — Huánuco">
 <meta property="og:description" content="Cuidamos a tu mascota como parte de la familia. Reserva tu cita por WhatsApp.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1200&q=75">
+<meta property="og:image" content="https://huellitas-demo.vercel.app/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Veterinaria Huellitas en Huánuco: Cuidamos a tu mascota como parte de la familia">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Veterinaria Huellitas — Huánuco">
+<meta name="twitter:description" content="Cuidamos a tu mascota como parte de la familia. Reserva tu cita por WhatsApp.">
+<meta name="twitter:image" content="https://huellitas-demo.vercel.app/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=800&h=1000&fit=crop&q=62&auto=format" media="(max-width:560px)">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1680&q=55&auto=format" media="(min-width:561px)">
+<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=800&h=1000&fit=crop&q=62&auto=format" media="(max-width:560px)">
+<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1680&q=55&auto=format" media="(min-width:561px)">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--o:#E8743B;--o2:#C85A22;--g:#1E7A5A;--deep:#113A2C;--ink:#1F2A37;--mut:#56606E;--bg:#FFFDF8;--line:#EFE7D6;--peach:#FFE9D6;--mint:#E4F3EC;--sun:#FFD27A;--ease:cubic-bezier(.2,.8,.2,1)}
@@ -141,7 +153,7 @@ section{padding:100px 0;scroll-margin-top:64px}
 .plan:before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.07)}
 .plan>*{position:relative}
 .plan .pt{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;font-size:13px;padding:5px 12px;border-radius:999px}
-.plan h3{margin:12px 0 12px;font-size:25px;font-weight:800}.plan ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;color:#DDF1E7}.plan li:before{content:"✓ ";color:var(--sun);font-weight:700}
+.plan h3{margin:12px 0 12px;font-size:25px;font-weight:800}.plan ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;color:#DDF1E7}.plan li:before{content:"";width:16px;height:16px;flex:none;display:inline-block;vertical-align:-2px;margin-right:6px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;color:var(--sun)}
 .plan .pp{text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}.plan .pp small{color:#CBE9DB}.plan .pp s{opacity:.75}.plan .pp b{font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1.05;margin-bottom:8px}
 .mini{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:18px}
 .m{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;gap:14px;align-items:center;transition:transform .3s var(--ease),box-shadow .3s}
@@ -188,7 +200,7 @@ section{padding:100px 0;scroll-margin-top:64px}
 .badge b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:38px;line-height:1}
 .check{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
 .check li{display:flex;gap:12px;font-size:17px;line-height:1.5}
-.check li:before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--g);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+.check li:before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/15px no-repeat;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
 
 /* equipo */
 .team{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
@@ -292,7 +304,7 @@ footer a{text-decoration:none;display:inline-block;padding:3px 0}footer a:hover{
 .stp{text-align:left;padding:0}
 .stp .dot{position:absolute;left:-72px;top:0;margin:0}
 .nums{grid-template-columns:1fr 1fr}
-.about,.book{grid-template-columns:1fr}
+.about,.book{grid-template-columns:1fr}.about .collage{order:1}
 .team,.reviews{grid-template-columns:1fr}.r:first-child{grid-column:auto}
 .gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gal .big{grid-column:span 2;grid-row:auto}
 .collage{height:380px}
@@ -332,9 +344,13 @@ html{scroll-behavior:auto}
 .rv{opacity:1;transform:none}
 .hero picture img{transform:scaleX(-1)}
 }
+.i{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.i.s{width:15px;height:15px;vertical-align:-2px;margin-right:2px}
+.float .ic .i,.m .ic .i,.info .ic .i,.stp .em .i{width:24px;height:24px;color:var(--g)}.m .ic .i{color:var(--o2)}.stp .em .i{color:var(--sun)}footer h4 .i{color:var(--o)}
+.lr{border:0;border-radius:22px;padding:30px 26px 24px;max-width:min(420px,calc(100vw - 40px));background:#FFFDF8;color:#1F2A37;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);text-align:center}.lr::backdrop{background:rgba(10,12,14,.6)}.lr .ico{width:54px;height:54px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:color-mix(in srgb,#1E7A5A 14%,transparent);color:#1E7A5A}.lr .ico .i{width:26px;height:26px}.lr h3{margin:0 0 8px;font-size:21px;line-height:1.25;color:#1F2A37}.lr p{margin:0 0 20px;font-size:16px;line-height:1.55;opacity:.85}.lr button{min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#1E7A5A;color:#fff;font:inherit;font-weight:700;cursor:pointer}.lr button:focus-visible{outline:3px solid #1E7A5A;outline-offset:3px}@media (prefers-reduced-motion:no-preference){.lr[open]{animation:lrIn .25s cubic-bezier(.2,.8,.2,1)}@keyframes lrIn{from{opacity:0;transform:translateY(12px) scale(.97)}}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-cat" viewBox="0 0 24 24"><path d="M12 5c.7 0 1.4.1 2 .3 1.8-2 5-2.8 6.4-2.3 1.4.6-.4 7-.4 7 .6 1.1 1 2.2 1 3.4C21 17.9 17 21 12 21s-9-3-9-7.6c0-1.2.5-2.4 1-3.4 0 0-1.9-6.4-.5-7 1.4-.6 4.7.2 6.5 2.2A9 9 0 0 1 12 5Z"/><path d="M8 14v.5"/><path d="M16 14v.5"/><path d="M11.25 16.25h1.5L12 17z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8"/><path d="M8 12h8"/></symbol><symbol id="i-dog" viewBox="0 0 24 24"><path d="M11.25 16.25h1.5L12 17z"/><path d="M16 14v.5"/><path d="M4.4 11.2A13 13 0 0 0 4 14.6C4 18.7 7.6 21 12 21s8-2.3 8-6.4a11.7 11.7 0 0 0-.5-3.3"/><path d="M8 14v.5"/><path d="M8.5 8.5c-.4 1-1.1 2-2.3 2.5-1.9.7-3.6-.3-3.7-1-.1-1 1.2-6.5 4-7 1.9-.3 3.7.8 3.7 2.2A7.5 7.5 0 0 1 14 5.3c0-1.4 1.8-2.6 3.8-2.3 2.8.5 4.1 6 4 7-.1.7-1.7 1.7-3.7 1-1.2-.5-1.8-1.5-2.2-2.5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v8"/></symbol><symbol id="i-micro" viewBox="0 0 24 24"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></symbol><symbol id="i-paw" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.8 1C6.5 17.5 6.5 17.5 4.5 16.8A3.5 3.5 0 0 1 5.5 10Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-rabbit" viewBox="0 0 24 24"><path d="M13 16a3 3 0 0 1 2.2 5"/><path d="M18 12h.01"/><path d="M18 21h-8a4 4 0 0 1-4-4 7 7 0 0 1 7-7h.2L9.6 6.4a1 1 0 1 1 2.8-2.8L15.8 7h.2c3.3 0 6 2.7 6 6v1a2 2 0 0 1-2 2h-1a3 3 0 0 0-3 3"/><path d="M20 8.5V4a2 2 0 1 0-4 0v3"/><path d="M7.6 12.5a3 3 0 1 0-1.6 4.3"/></symbol><symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 1 1 10 0v6"/><path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"/><path d="M21 12h1"/><path d="M18.5 4.5 18 5"/><path d="M2 12h1"/><path d="M12 2v1"/><path d="m4.9 4.9.7.7"/><path d="M12 12v6"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2 2 0 0 0 1.6 1.2l5.2.7a.5.5 0 0 1 .3.9l-3.8 3.7a2 2 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2 2 0 0 0-2 0L6.4 21a.5.5 0 0 1-.8-.6l.9-5.1a2 2 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.7a2 2 0 0 0 1.6-1.2z"/></symbol><symbol id="i-steth" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol><symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/></symbol></defs></svg>
 
 <div class="demo-bar">Esta es una <b>página de demostración</b> con un negocio inventado. ¿Quieres una así para tu veterinaria? <a href="https://denis-tumbay-web.vercel.app">Habla con nuByte</a></div>
 
@@ -375,19 +391,19 @@ Huellitas</a>
 <img src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?w=120&h=120&fit=crop&q=70&auto=format" alt="Perro atendido en Huellitas">
 <img src="https://images.unsplash.com/photo-1765382119933-77efd0ee2921?w=120&h=120&fit=crop&q=70&auto=format" alt="Mascotas atendidas en Huellitas">
 </div>
-<div><span class="stars">★★★★★</span><b>+3,000 mascotas atendidas</b><small>Familias de todo Huánuco confían en nosotros</small></div>
+<div><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><b>+3,000 mascotas atendidas</b><small>Familias de todo Huánuco confían en nosotros</small></div>
 </div>
 </div>
 <div class="floats rv d3">
-<div class="float f1"><div class="ic" style="background:#E4F3EC">💉</div><div><b>Vacunas al día</b>Te recordamos cada fecha</div></div>
-<div class="float f2"><div class="ic" style="background:#FFE9D6">⏱️</div><div><b>Sin colas</b>Reserva por WhatsApp</div></div>
+<div class="float f1"><div class="ic" style="background:#E4F3EC"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></div><div><b>Vacunas al día</b>Te recordamos cada fecha</div></div>
+<div class="float f2"><div class="ic" style="background:#FFE9D6"><svg class="i" aria-hidden="true"><use href="#i-timer"/></svg></div><div><b>Sin colas</b>Reserva por WhatsApp</div></div>
 </div>
 </div>
 </div>
 
 <div class="urg">
 <div class="wrap">
-<div><strong>🚨 ¿Urgencia con tu mascota?</strong><br>Atendemos emergencias las 24 horas, todos los días.</div>
+<div><strong><svg class="i" aria-hidden="true"><use href="#i-siren"/></svg> ¿Urgencia con tu mascota?</strong><br>Atendemos emergencias las 24 horas, todos los días.</div>
 <a class="btn" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">Escribir a urgencias</a>
 </div>
 </div>
@@ -406,9 +422,9 @@ Huellitas</a>
 <div class="plan rv d2"><div><span class="pt">Plan Cachorro</span><h3>Todo su primer año, en un solo paquete</h3><ul><li>3 vacunas + carné</li><li>3 desparasitaciones</li><li>1 baño de regalo</li><li>Recordatorios por WhatsApp</li></ul></div><div class="pp"><small>Precio cerrado</small><s>S/ 165</s><b>S/ 139</b><a class="btn btn-o" href="#citas">Lo quiero</a></div></div>
 </div>
 <div class="mini">
-<div class="m rv"><div class="ic">🏥</div><div><b>Cirugías y esterilización</b><span>Desde S/ 180</span></div></div>
-<div class="m rv d1"><div class="ic">🔬</div><div><b>Laboratorio y ecografía</b><span>Resultados el mismo día</span></div></div>
-<div class="m rv d2"><div class="ic">🛍️</div><div><b>Farmacia y alimentos</b><span>Consulta stock</span></div></div>
+<div class="m rv"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-cross"/></svg></div><div><b>Cirugías y esterilización</b><span>Desde S/ 180</span></div></div>
+<div class="m rv d1"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-micro"/></svg></div><div><b>Laboratorio y ecografía</b><span>Resultados el mismo día</span></div></div>
+<div class="m rv d2"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg></div><div><b>Farmacia y alimentos</b><span>Consulta stock</span></div></div>
 </div>
 </div>
 </section>
@@ -421,10 +437,10 @@ Huellitas</a>
 <p class="sub rv d2">Desde que llegas hasta que vuelve a casa, sabes qué pasa en cada momento de su consulta.</p>
 </div>
 <ol class="steps" id="steps">
-<li class="stp"><span class="dot">1</span><div class="card"><span class="em" aria-hidden="true">🏡</span><h3>Te recibimos</h3><p>Llegas con tu cita reservada por WhatsApp, sin colas. Registramos a tu mascota y su historial.</p></div></li>
-<li class="stp"><span class="dot">2</span><div class="card"><span class="em" aria-hidden="true">🩺</span><h3>La revisamos con calma</h3><p>Examen completo y sin apuros: peso, temperatura, piel, oídos y dientes.</p></div></li>
-<li class="stp"><span class="dot">3</span><div class="card"><span class="em" aria-hidden="true">💬</span><h3>Te explicamos todo</h3><p>Diagnóstico claro y el precio del tratamiento antes de empezar. Tú decides.</p></div></li>
-<li class="stp"><span class="dot">4</span><div class="card"><span class="em" aria-hidden="true">💚</span><h3>Seguimos contigo</h3><p>Te escribimos para saber cómo sigue y te recordamos sus próximas vacunas.</p></div></li>
+<li class="stp"><span class="dot">1</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span><h3>Te recibimos</h3><p>Llegas con tu cita reservada por WhatsApp, sin colas. Registramos a tu mascota y su historial.</p></div></li>
+<li class="stp"><span class="dot">2</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-steth"/></svg></span><h3>La revisamos con calma</h3><p>Examen completo y sin apuros: peso, temperatura, piel, oídos y dientes.</p></div></li>
+<li class="stp"><span class="dot">3</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Te explicamos todo</h3><p>Diagnóstico claro y el precio del tratamiento antes de empezar. Tú decides.</p></div></li>
+<li class="stp"><span class="dot">4</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Seguimos contigo</h3><p>Te escribimos para saber cómo sigue y te recordamos sus próximas vacunas.</p></div></li>
 </ol>
 <div class="stats">
 <div class="stats-head"><h3 class="rv">Huellitas en números</h3><span class="ex rv d1">Cifras de ejemplo · demo</span></div>
@@ -481,12 +497,12 @@ Huellitas</a>
 <div class="center">
 <span class="kicker rv">Opiniones</span>
 <h2 class="h2 rv d1">Lo que dicen las familias</h2>
-<p class="sub rv d2" style="margin-bottom:14px">Lo que dicen las familias en Google.</p><div class="gbadge rv d3" style="margin-bottom:40px"><b>4.9</b><span>★★★★★</span><span>96 reseñas en Google</span></div>
+<p class="sub rv d2" style="margin-bottom:14px">Lo que dicen las familias en Google.</p><div class="gbadge rv d3" style="margin-bottom:40px"><b>4.9</b><span role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><span>96 reseñas en Google</span></div>
 </div>
 <div class="reviews">
-<div class="r rv"><span class="stars">★★★★★</span><p>“Llevé a mi perrito de urgencia un domingo en la noche y me atendieron al toque. Muy amables y le explicaron todo a mi familia.”</p><div class="who"><div>A</div><span><b>Andrea</b><small>Dueña de Rocky</small></span></div></div>
-<div class="r rv d1"><span class="stars">★★★★★</span><p>“Reservé por WhatsApp y no tuve que esperar nada. Mi gata es muy nerviosa y la trataron con mucha paciencia.”</p><div class="who"><div>J</div><span><b>José</b><small>Dueño de Mishi</small></span></div></div>
-<div class="r rv d2"><span class="stars">★★★★★</span><p>“El baño y corte quedaron perfectos. Además me mandan recordatorio de sus vacunas, ya no se me olvida.”</p><div class="who"><div>R</div><span><b>Rosa</b><small>Dueña de Copito</small></span></div></div>
+<div class="r rv"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Llevé a mi perrito de urgencia un domingo en la noche y me atendieron al toque. Muy amables y le explicaron todo a mi familia.”</p><div class="who"><div>A</div><span><b>Andrea</b><small>Dueña de Rocky</small></span></div></div>
+<div class="r rv d1"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Reservé por WhatsApp y no tuve que esperar nada. Mi gata es muy nerviosa y la trataron con mucha paciencia.”</p><div class="who"><div>J</div><span><b>José</b><small>Dueño de Mishi</small></span></div></div>
+<div class="r rv d2"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“El baño y corte quedaron perfectos. Además me mandan recordatorio de sus vacunas, ya no se me olvida.”</p><div class="who"><div>R</div><span><b>Rosa</b><small>Dueña de Copito</small></span></div></div>
 </div>
 <p class="note-ex">Opiniones de ejemplo para esta demostración.</p>
 </div>
@@ -512,9 +528,9 @@ Huellitas</a>
 <h2 class="h2 rv d1">Reserva tu cita en 1 minuto</h2>
 <p class="sub rv d2" style="margin-bottom:26px">Llena estos datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos en minutos.</p>
 <div class="info rv d3">
-<div><span class="ic">📍</span><span><b>Dirección</b>Jr. Ejemplo 123, Huánuco (dirección de muestra)</span></div>
-<div><span class="ic">🕘</span><span><b>Horario</b>Lun–Sáb: 9:00 a. m. – 8:00 p. m. · Dom: 9:00 a. m. – 1:00 p. m.<br>Urgencias: 24 horas</span></div>
-<div><span class="ic">📞</span><span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Dirección</b>Jr. Ejemplo 123, Huánuco (dirección de muestra)</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>Horario</b>Lun–Sáb: 9:00 a. m. – 8:00 p. m. · Dom: 9:00 a. m. – 1:00 p. m.<br>Urgencias: 24 horas</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
 </div>
 </div>
 <form id="f" class="rv d2">
@@ -524,7 +540,7 @@ Huellitas</a>
 <label>Nombre de tu mascota<input name="m" required placeholder="Ej.: Toby"></label>
 </div>
 <div><label style="margin-bottom:8px">Tu mascota es</label>
-<div class="chips"><input type="radio" name="t" id="t1" value="Perro" checked><label for="t1">🐶 Perro</label><input type="radio" name="t" id="t2" value="Gato"><label for="t2">🐱 Gato</label><input type="radio" name="t" id="t3" value="Otro"><label for="t3">🐰 Otro</label></div></div>
+<div class="chips"><input type="radio" name="t" id="t1" value="Perro" checked><label for="t1"><svg class="i" aria-hidden="true"><use href="#i-dog"/></svg> Perro</label><input type="radio" name="t" id="t2" value="Gato"><label for="t2"><svg class="i" aria-hidden="true"><use href="#i-cat"/></svg> Gato</label><input type="radio" name="t" id="t3" value="Otro"><label for="t3"><svg class="i" aria-hidden="true"><use href="#i-rabbit"/></svg> Otro</label></div></div>
 <label>Servicio<select name="s"><option>Consulta general</option><option>Vacunas</option><option>Desparasitación</option><option>Cirugía</option><option>Baño y peluquería</option></select></label>
 <div class="row">
 <label>Día<input type="date" name="d" required></label>
@@ -561,16 +577,16 @@ Huellitas</a>
 <footer>
 <div class="wrap">
 <div class="cols">
-<div><h4>🐾 Huellitas</h4>Veterinaria en Huánuco.<br>Cuidamos a tu mascota como familia.</div>
+<div><h4><svg class="i" aria-hidden="true"><use href="#i-paw"/></svg> Huellitas</h4>Veterinaria en Huánuco.<br>Cuidamos a tu mascota como familia.</div>
 <div><h4>Servicios</h4><a href="#servicios">Consultas</a><br><a href="#servicios">Vacunas</a><br><a href="#servicios">Peluquería</a></div>
 <div><h4>Horario</h4>Lun–Sáb: 9 a. m. – 8 p. m.<br>Dom: 9 a. m. – 1 p. m.<br>Urgencias 24 h</div>
 <div><h4>Contacto</h4>Jr. Ejemplo 123, Huánuco<br>WhatsApp 999 999 999</div>
 </div>
-<div class="credit"><a href="#citas">📕 Libro de reclamaciones</a> · Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">nuByte</a> · Agencia digital</div>
+<div class="credit"><a href="#libro-de-reclamaciones" role="button" aria-haspopup="dialog" data-lr><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> Libro de reclamaciones</a> · Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">nuByte</a> · Agencia digital</div>
 </div>
 </footer>
 
-<a class="sos" href="tel:+51999999999" aria-label="Llamar por emergencia">🚨 Emergencia 24 h</a>
+<a class="sos" href="tel:+51999999999" aria-label="Llamar por emergencia"><svg class="i" aria-hidden="true"><use href="#i-siren"/></svg> Emergencia 24 h</a>
 <a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">
 <svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.300-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
 </a>
@@ -646,6 +662,19 @@ var hoy=lima();document.querySelector('input[type=date]').min=hoy.getFullYear()+
 </script>
 <script>
 if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
+/* Libro de reclamaciones: aviso de demo */
+document.addEventListener('click',function(e){var a=e.target.closest('[data-lr]');if(!a)return;e.preventDefault();var lr=document.getElementById('libro-de-reclamaciones');if(lr.showModal)lr.showModal();else alert(lr.querySelector('p').textContent)});
+document.addEventListener('click',function(e){if(e.target.id==='libro-de-reclamaciones')e.target.close()});
+/* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
+(function(){
+var H=function(){var s=document.querySelector('section');return parseFloat(s&&getComputedStyle(s).scrollMarginTop)||64};
+function ir(el){var beh=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',n=0,last=-1,quieto=0,t0=Date.now();
+function y(){var m=Math.max(parseFloat(getComputedStyle(el).scrollMarginTop)||0,H());return Math.max(0,Math.round(el.getBoundingClientRect().top+scrollY-m))}
+scrollTo({top:y(),behavior:beh});
+var t=setInterval(function(){if(Math.abs(scrollY-last)<1){if(++quieto>=2){if(Math.abs(y()-scrollY)>3&&n<5){n++;quieto=0;scrollTo({top:y(),behavior:beh})}else clearInterval(t)}}else quieto=0;last=scrollY;if(Date.now()-t0>7000)clearInterval(t)},120)}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;var el;try{el=document.querySelector(id)}catch(_){return}if(!el)return;e.preventDefault();history.pushState(null,'',id);requestAnimationFrame(function(){ir(el)})});
+})();
 </script>
+<dialog class="lr" id="libro-de-reclamaciones" aria-labelledby="lrT"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div><h3 id="lrT">Libro de reclamaciones</h3><p>Aquí va el Libro de reclamaciones virtual de tu negocio. Lo incluimos en tu página real.</p><form method="dialog"><button>Entendido</button></form></dialog>
 </body>
 </html>
