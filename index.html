@@ -576,6 +576,9 @@ Huellitas</a>
 </a>
 
 <script>
+/* hora de Perú (America/Lima, UTC-5 todo el año) sin importar la zona del aparato */
+function lima(){var d=new Date();return new Date(d.getTime()+(d.getTimezoneOffset()-300)*60000)}
+function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // navbar: se fija, cambia de fondo y se achica al bajar
@@ -639,7 +642,7 @@ window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
 var dIn=document.querySelector('input[type=date]'),tSel=document.getElementById('turno'),tHint=document.getElementById('turno-hint'),tTxt=tHint.innerHTML;
 dIn.addEventListener('change',function(){var dom=!!dIn.value&&bonita(dIn.value).indexOf('domingo')===0;tSel.options[1].disabled=dom;if(dom)tSel.value='Mañana';
 tHint.innerHTML=(dom?'Los domingos atendemos solo en la mañana. ':'')+tTxt});
-var hoy=new Date();document.querySelector('input[type=date]').min=hoy.getFullYear()+'-'+('0'+(hoy.getMonth()+1)).slice(-2)+'-'+('0'+hoy.getDate()).slice(-2);
+var hoy=lima();document.querySelector('input[type=date]').min=hoy.getFullYear()+'-'+('0'+(hoy.getMonth()+1)).slice(-2)+'-'+('0'+hoy.getDate()).slice(-2);
 </script>
 <script>
 if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
