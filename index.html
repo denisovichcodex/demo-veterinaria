@@ -442,15 +442,15 @@ function bonita(s){var p=s.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);return dia
 
 document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();
-var d=new FormData(this),q=encodeURIComponent;
-var msg='Hola Huellitas 🐾, quiero reservar una cita.%0A'+
-'*Nombre:* '+q(d.get('n'))+'%0A'+
-'*Mascota:* '+q(d.get('m'))+' ('+q(d.get('t'))+')%0A'+
-'*Servicio:* '+q(d.get('s'))+'%0A'+
-'*Día:* '+q(bonita(d.get('d')))+', turno '+q(d.get('h').toLowerCase())+
-(d.get('c')?'%0A*Comentario:* '+q(d.get('c')):'')+
-'%0A%0A(Mensaje enviado desde la demo de nuByte)';
-window.open('https://wa.me/51900202072?text='+msg,'_blank');
+var d=new FormData(this);
+var msg='Hola Huellitas 🐾, quiero reservar una cita.\n'+
+'*Nombre:* '+d.get('n')+'\n'+
+'*Mascota:* '+d.get('m')+' ('+d.get('t')+')\n'+
+'*Servicio:* '+d.get('s')+'\n'+
+'*Día:* '+bonita(d.get('d'))+', turno '+d.get('h').toLowerCase()+
+(d.get('c')?'\n*Comentario:* '+d.get('c'):'')+
+'\n\n(Mensaje enviado desde la demo de nuByte)';
+window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
 });
 document.querySelector('input[type=date]').min=new Date().toISOString().slice(0,10);
 </script>
