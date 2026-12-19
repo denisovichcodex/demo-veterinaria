@@ -2,701 +2,612 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Veterinaria Huellitas en Huánuco | Consulta desde S/ 40 (demo)</title>
+<meta name="description" content="Veterinaria Huellitas en la Plaza de Armas de Huánuco: consultas desde S/ 40, vacunas, cirugías, baño y urgencias 24 horas. Página de demostración de nuByte.">
+<link rel="canonical" href="https://huellitas-demo.vercel.app/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Veterinaria Huellitas — Huánuco (demo)</title>
-<meta name="description" content="Veterinaria Huellitas en Huánuco: consultas, vacunas, cirugías y peluquería para tu mascota. Página de demostración hecha por nuByte, agencia digital.">
-<link rel="canonical" href="https://huellitas-demo.vercel.app/">
+<meta name="theme-color" content="#14306B">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Veterinaria Huellitas">
 <meta property="og:locale" content="es_PE">
 <meta property="og:url" content="https://huellitas-demo.vercel.app/">
-<meta property="og:title" content="Veterinaria Huellitas — Huánuco">
-<meta property="og:description" content="Cuidamos a tu mascota como parte de la familia. Reserva tu cita por WhatsApp.">
+<meta property="og:title" content="Veterinaria Huellitas, Huánuco">
+<meta property="og:description" content="Tranqui, Toby. Aquí te revisan con calma. Consulta desde S/ 40 y urgencias 24 horas.">
 <meta property="og:image" content="https://huellitas-demo.vercel.app/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Veterinaria Huellitas en Huánuco: Cuidamos a tu mascota como parte de la familia">
+<meta property="og:image:alt" content="Veterinaria Huellitas en Huánuco: Tranqui, Toby. Aquí te revisan con calma.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Veterinaria Huellitas — Huánuco">
-<meta name="twitter:description" content="Cuidamos a tu mascota como parte de la familia. Reserva tu cita por WhatsApp.">
-<meta name="twitter:image" content="https://huellitas-demo.vercel.app/og.jpg">
-<link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?rect=380,0,1776,1704&w=800&h=768&fit=crop&q=62&auto=format" media="(max-width:560px)">
-<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1680&q=55&auto=format" media="(min-width:561px)">
-<link rel="preload" href="/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="/img/toby-camilla-m.webp" type="image/webp" fetchpriority="high" media="(max-width:860px)">
+<link rel="preload" as="image" href="/img/toby-camilla-d.webp" type="image/webp" fetchpriority="high" media="(min-width:861px)">
+<link rel="preload" href="/fonts/sofia-sans-xc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/sofia-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["VeterinaryCare","LocalBusiness"],"@id":"https://huellitas-demo.vercel.app/#negocio","name":"Veterinaria Huellitas (demo)","description":"Página de demostración de un negocio inventado, hecha por nuByte. Consultas, vacunas, cirugías, baño y urgencias para perros y gatos en Huánuco.","url":"https://huellitas-demo.vercel.app/","image":"https://huellitas-demo.vercel.app/og.jpg","priceRange":"S/ 30 - S/ 180","currenciesAccepted":"PEN","paymentAccepted":"Efectivo, Yape, Plin, tarjetas de débito y crédito","address":{"@type":"PostalAddress","streetAddress":"Jr. Ejemplo 123, Plaza de Armas (dirección de muestra)","addressLocality":"Huánuco","addressRegion":"Huánuco","addressCountry":"PE"},"areaServed":{"@type":"City","name":"Huánuco"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"20:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"09:00","closes":"13:00"}],
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Servicios y precios","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Consulta general"},"priceSpecification":{"@type":"PriceSpecification","minPrice":40,"priceCurrency":"PEN"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Vacunas y desparasitación"},"priceSpecification":{"@type":"PriceSpecification","minPrice":35,"priceCurrency":"PEN"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Baño y peluquería"},"priceSpecification":{"@type":"PriceSpecification","minPrice":30,"priceCurrency":"PEN"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Cirugías y esterilización"},"priceSpecification":{"@type":"PriceSpecification","minPrice":180,"priceCurrency":"PEN"}},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Plan Cachorro"},"price":139,"priceCurrency":"PEN"}]}},
+{"@type":"FAQPage","@id":"https://huellitas-demo.vercel.app/#preguntas","mainEntity":[
+{"@type":"Question","name":"¿Cuánto cuesta la consulta?","acceptedAnswer":{"@type":"Answer","text":"La consulta general cuesta desde S/ 40. El precio final depende del tamaño y del estado de tu mascota, y te lo decimos antes de empezar cualquier tratamiento."}},
+{"@type":"Question","name":"¿Necesito cita o puedo ir sin avisar?","acceptedAnswer":{"@type":"Answer","text":"Puedes venir sin cita. Si agendas por WhatsApp, te separamos la hora y entras sin hacer cola."}},
+{"@type":"Question","name":"¿Atienden urgencias de noche y los domingos?","acceptedAnswer":{"@type":"Answer","text":"Sí, las urgencias se atienden las 24 horas, todos los días. Escríbenos por WhatsApp antes de salir para recibirte preparados."}},
+{"@type":"Question","name":"Mi mascota se pone nerviosa, ¿qué hago?","acceptedAnswer":{"@type":"Answer","text":"Cuéntanoslo en el comentario de la cita. La revisamos con calma y sin apuros."}},
+{"@type":"Question","name":"¿Cada cuánto debo vacunar a mi mascota?","acceptedAnswer":{"@type":"Answer","text":"Depende de la edad. Los cachorros necesitan varias dosis en sus primeros meses y después un refuerzo cada año. En la consulta te damos su calendario y te recordamos cada fecha por WhatsApp."}},
+{"@type":"Question","name":"¿Qué incluye el Plan Cachorro?","acceptedAnswer":{"@type":"Answer","text":"Incluye 3 vacunas con su carné, 3 desparasitaciones, 1 baño y los recordatorios por WhatsApp. Cuesta S/ 139."}},
+{"@type":"Question","name":"¿Cómo puedo pagar?","acceptedAnswer":{"@type":"Answer","text":"Con efectivo, Yape, Plin y tarjetas de débito o crédito."}},
+{"@type":"Question","name":"¿Atienden conejos, hámsters u otras mascotas?","acceptedAnswer":{"@type":"Answer","text":"Atendemos sobre todo perros y gatos. Si tienes otra mascota, escríbenos por WhatsApp y te decimos si podemos verla."}}]}]}
+</script>
 <style>
-/* fuentes propias (WOFF2) */
-@font-face{font-family:'Bricolage Grotesque';font-style:normal;font-weight:600 800;font-display:swap;src:url(/fonts/bricolage-grotesque.woff2) format('woff2')}
-@font-face{font-family:'Nunito';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/nunito.woff2) format('woff2')}
-:root{--o:#E8743B;--o2:#B84E1A;--g:#1B7053;--deep:#113A2C;--ink:#1F2A37;--mut:#56606E;--bg:#FFFDF8;--line:#EFE7D6;--peach:#FFE9D6;--mint:#E4F3EC;--sun:#FFD27A;--ease:cubic-bezier(.2,.8,.2,1)}
+@font-face{font-family:"Sofia Sans";font-weight:400 700;font-display:swap;src:url(/fonts/sofia-sans.woff2) format("woff2")}
+@font-face{font-family:"Sofia XC";font-weight:800;font-display:swap;src:url(/fonts/sofia-sans-xc.woff2) format("woff2")}
+/* respaldo angosto: ocupa casi lo mismo que Sofia XC mientras carga */
+@font-face{font-family:"XC respaldo";src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold");size-adjust:66%}
+:root{--tinta:#14306B;--suave:#43568A;--celeste:#CFE6F5;--raya:#B7CFE6;--naranja:#C2410C;--sale:cubic-bezier(.23,1,.32,1);--barra:56px}
 *{box-sizing:border-box}
-html{overflow-x:hidden;scroll-behavior:smooth}
-body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--ink);background:var(--bg);overflow-x:clip;-webkit-font-smoothing:antialiased}
-body.lock{overflow:hidden}
-a{color:inherit}
+html{scroll-padding-top:calc(var(--barra) + 16px);-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;font:17px/1.5 "Sofia Sans",system-ui,sans-serif;color:var(--tinta);background:#fff;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body.quieta{overflow:hidden}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0;padding:0}
+ul,ol{list-style:none}
 img{display:block;max-width:100%}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-h1,h2,h3,.serif{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.02em}
-.demo-bar{position:relative;z-index:60;background:var(--ink);color:#fff;font-size:15px;text-align:center;padding:9px 16px;line-height:1.45}
-.demo-bar a{color:var(--sun);font-weight:700}
-:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+a{color:inherit}
+::selection{background:var(--tinta);color:#fff}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px;border-radius:4px}
+h1,h2,.marca,.grande{font-family:"Sofia XC","XC respaldo",sans-serif;font-weight:800;letter-spacing:-.005em}
+h2{font-size:clamp(46px,6vw,84px);line-height:.95;text-wrap:balance}
+h3{font-size:21px;line-height:1.25;font-weight:700}
+p{text-wrap:pretty}
+.ancho{max-width:1240px;margin:0 auto;padding:0 18px}
+section{padding:54px 0}
+.bajada{margin-top:12px;max-width:56ch;color:var(--suave)}
+.i{width:22px;height:22px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
-/* navbar */
-header{position:absolute;left:0;right:0;z-index:50;color:#fff;transition:background .35s,box-shadow .35s,color .35s}
-header.fix{position:fixed;top:0;background:rgba(255,253,248,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:var(--ink);box-shadow:0 1px 0 var(--line),0 10px 30px -18px rgba(31,42,55,.35)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;transition:padding .35s var(--ease)}
-header.fix .nav{padding:10px 24px}
-.logo{display:flex;align-items:center;gap:10px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:25px;text-decoration:none;min-height:44px;transition:font-size .35s var(--ease)}
-.logo svg{width:44px;height:44px;transition:width .35s var(--ease),height .35s var(--ease)}
-header.fix .logo{font-size:22px}header.fix .logo svg{width:36px;height:36px}
-.links{display:flex;gap:26px;font-weight:700;font-size:16px}
-.links a{text-decoration:none;position:relative;padding:6px 0}
-.links a:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:2px;border-radius:2px;background:var(--o);transform:scaleX(0);transform-origin:right;transition:transform .3s var(--ease)}
-.links a:hover:after{transform:scaleX(1);transform-origin:left}
-.acts{display:flex;align-items:center;gap:8px}
-.burger{display:none;position:relative;width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(255,255,255,.65);background:rgba(255,255,255,.12);color:inherit;cursor:pointer;transition:transform .15s,border-color .3s,background .3s}
-.burger:active{transform:scale(.92)}
-header.fix .burger{border-color:var(--line);background:#fff}
-.burger span{position:absolute;left:12px;right:12px;height:2px;border-radius:2px;background:currentColor;transition:transform .3s var(--ease),opacity .2s}
-.burger span:nth-child(1){top:15px}.burger span:nth-child(2){top:21px}.burger span:nth-child(3){top:27px}
-.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
-.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
-.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
-header.menu-on{color:#fff}
-header.menu-on.fix{background:var(--deep);box-shadow:none}
-header.menu-on .burger{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.65)}
-.mnav{position:fixed;inset:0;z-index:45;background:var(--deep);color:#fff;display:flex;flex-direction:column;justify-content:center;padding:120px 28px 40px;opacity:0;transition:opacity .3s var(--ease)}
-.mnav[hidden]{display:none}
-.mnav.on{opacity:1}
-.mnav a:not(.btn){font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:34px;line-height:1.1;text-decoration:none;padding:10px 0;min-height:56px;border-bottom:1px solid rgba(255,255,255,.14);transform:translateY(14px);opacity:0;transition:transform .5s var(--ease),opacity .5s,color .2s}
-.mnav.on a:not(.btn){transform:none;opacity:1}
-.mnav a:not(.btn):hover,.mnav a:not(.btn):active{color:var(--sun)}
-.mnav a:nth-child(2){transition-delay:.04s}.mnav a:nth-child(3){transition-delay:.08s}.mnav a:nth-child(4){transition-delay:.12s}.mnav a:nth-child(5){transition-delay:.16s}.mnav a:nth-child(6){transition-delay:.2s}
-.mnav .btn{margin-top:28px;align-self:flex-start}
+/* botones: se encogen al tocarlos, nada más se mueve */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border:0;border-radius:12px;background:var(--tinta);color:#fff;font:700 18px/1.2 "Sofia Sans",system-ui,sans-serif;text-decoration:none;text-align:center;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent;transition:transform .16s var(--sale),background-color .16s ease}
+.btn:active{transform:scale(.97)}
+.btn.p{background:var(--naranja)}
+.btn[disabled]{opacity:.75;cursor:default}
+.liga{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-underline-offset:4px;text-decoration-thickness:2px}
 
-/* botones */
-.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;min-height:48px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s,border-color .25s}
-.btn:hover{transform:translateY(-3px)}
-.btn:active{transform:translateY(0) scale(.96);transition-duration:.08s}
-.btn svg{width:18px;height:18px;transition:transform .25s var(--ease)}
-.btn:hover svg{transform:translateX(4px)}
-.btn-o{background:var(--o2);color:#fff;box-shadow:0 12px 26px -10px rgba(200,90,34,.6)}.btn-o:hover{background:#9C4014;box-shadow:0 18px 32px -12px rgba(200,90,34,.7)}
-.btn-g{background:var(--g);color:#fff;box-shadow:0 12px 26px -10px rgba(30,122,90,.55)}.btn-g:hover{background:#17654A}
-.btn-w{background:#fff;color:var(--ink);border:2px solid var(--ink)}.btn-w:hover{background:var(--ink);color:#fff}
-.btn-glass{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.75);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}.btn-glass:hover{background:#fff;color:var(--ink);border-color:#fff}
-header .btn{padding:11px 20px;min-height:44px;font-size:16px}
+.demo{background:var(--tinta);color:#fff;font-size:14px;text-align:center}
+.demo a{display:inline-flex;align-items:center;min-height:44px;margin:-5px 0;font-weight:700;text-underline-offset:3px}
 
-/* hero */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;color:#fff;background:#0f2a20;overflow:hidden}
-.hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%}
-.hero picture img{object-fit:cover;object-position:50% 45%;transform:scaleX(-1);animation:kb 14s var(--ease) both}
-@keyframes kb{from{transform:scaleX(-1) scale(1.08)}to{transform:scaleX(-1) scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,32,24,.92) 0%,rgba(10,32,24,.8) 38%,rgba(10,32,24,.62) 56%,rgba(10,32,24,.1) 74%),linear-gradient(0deg,rgba(10,32,24,.75) 0%,transparent 38%),linear-gradient(180deg,rgba(10,32,24,.72) 0%,transparent 24%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-top:150px;padding-bottom:70px;display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
-.hero .txt{max-width:640px}
-.pill{display:inline-flex;align-items:center;gap:8px;background:rgba(10,32,24,.72);border:1px solid rgba(255,255,255,.3);color:#fff;font-weight:700;font-size:14px;padding:8px 15px;border-radius:999px;margin-bottom:20px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.pill i{width:8px;height:8px;border-radius:50%;background:#4ADE80;box-shadow:0 0 0 4px rgba(74,222,128,.25);animation:pulse 1.8s infinite}
-@keyframes pulse{50%{box-shadow:0 0 0 8px rgba(74,222,128,0)}}
-h1{font-size:clamp(42px,6.6vw,88px);line-height:1.02;margin:0 0 22px;font-weight:800;text-shadow:0 2px 24px rgba(0,0,0,.3)}
-h1 span{color:var(--sun);position:relative;white-space:nowrap}
-h1 span svg{position:absolute;left:0;bottom:-8px;width:100%;height:14px}
-.lead{font-size:19px;line-height:1.6;color:#EEF4F0;margin:0 0 30px;max-width:540px}
-.cta{display:flex;flex-wrap:wrap;gap:12px}
-.proof{display:flex;align-items:center;gap:14px;margin-top:32px}
-.faces{display:flex}
-.faces img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:3px solid #fff;margin-left:-12px;background:var(--peach)}
-.faces img:first-child{margin-left:0}
-.proof b{display:block;font-size:15px}.proof small{color:#D7E4DD;font-size:15px}
-.stars{color:#F5A524;letter-spacing:2px}
-.proof .stars{color:var(--sun)}
-.floats{display:flex;flex-direction:column;gap:14px;align-items:flex-end}
-.float{background:rgba(255,255,255,.94);color:var(--ink);border-radius:20px;padding:14px 18px;box-shadow:0 16px 40px rgba(0,0,0,.25);display:flex;align-items:center;gap:12px;font-size:15px;animation:bob 4s ease-in-out infinite}
-.float b{display:block;font-size:16px}
-.float .ic{width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:22px}
-.f2{animation-delay:1.5s;margin-right:40px}
-@keyframes bob{50%{transform:translateY(-10px)}}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--raya)}
+header .ancho{display:flex;align-items:center;justify-content:space-between;gap:20px;height:var(--barra)}
+.marca{display:flex;align-items:center;gap:9px;min-height:44px;font-size:31px;line-height:1;text-decoration:none}
+.marca svg{width:36px;height:36px;flex:none}
+.nav{display:none}
+.abre{min-height:44px;padding:0 4px;margin-right:-4px;border:0;background:none;color:inherit;font:700 17px/1 "Sofia Sans",system-ui,sans-serif;cursor:pointer}
+.menu{position:fixed;inset:var(--barra) 0 0;z-index:49;background:var(--tinta);color:#fff;padding:20px 18px 40px;overflow:auto;opacity:0;visibility:hidden;transition:opacity .18s var(--sale),visibility 0s .18s}
+.menu.ve{opacity:1;visibility:visible;transition:opacity .22s var(--sale)}
+.menu a:not(.btn){display:flex;align-items:center;min-height:62px;font-size:44px;line-height:1;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.22)}
+.menu .btn{margin-top:26px;width:100%}
 
-/* urgencias */
-.urg{background:linear-gradient(90deg,#A8390A,#BE4812);color:#fff}
-.urg .wrap{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;padding:22px 24px}
-.urg strong{font-family:'Bricolage Grotesque',sans-serif;font-size:21px}
-.urg .btn{background:#fff;color:#B8400C}
+/* primera pantalla */
+.inicio{overflow:hidden}
+.inicio figure{position:relative;height:clamp(170px,calc(100svh - 538px),400px);background:var(--celeste)}
+.inicio picture,.inicio figure img{display:block;width:100%;height:100%}
+.inicio figure img{object-fit:cover;object-position:50% 18%}
+.sello-foto{position:absolute;right:14px;bottom:14px;width:clamp(84px,27vw,104px);transform:rotate(-11deg)}
+.texto{padding:18px 18px 0}
+h1{font-size:clamp(46px,15.2vw,62px);line-height:.92}
+h1 span{display:block;white-space:nowrap}
+.que{margin-top:12px;min-height:3em;font-weight:600}
+.pt{display:none}.pr{display:block;white-space:nowrap}
+.hora{display:flex;align-items:center;gap:7px;min-height:1.5em;margin:4px 0 14px;color:var(--suave);font-size:16px}
+.hora .i{width:18px;height:18px}
+.texto .btn{width:100%}
+.urge{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0 7px;font-size:16px}
 
-section{padding:100px 0;scroll-margin-top:64px}
-.tint{background:var(--mint)}
-.kicker{display:inline-block;color:var(--g);font-weight:700;font-size:14px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:12px}
-.h2{font-size:clamp(34px,4.6vw,56px);margin:0 0 14px;line-height:1.02;font-weight:800}
-.sub{color:var(--mut);font-size:17px;margin:0 0 44px;max-width:620px;line-height:1.6}
-.center{text-align:left}.center .sub{margin-left:auto;margin-right:auto}
+/* la primera visita: lo único que se mueve con el scroll */
+.visita{position:relative;height:250vh;padding:0;background:var(--celeste)}
+.fijo{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;overflow:clip;padding:calc(var(--barra) + 16px) 0 88px;display:flex;flex-direction:column;gap:14px}
+.cabeza{padding:0 18px}
+.cabeza h2{font-size:clamp(38px,11vw,46px)}
+.carne{display:flex;align-items:center;gap:12px;margin-top:12px;padding:9px 12px;background:#fff;border:2px solid var(--tinta);border-radius:8px}
+.carne dl{flex:1;min-width:0}
+.carne dt{font-size:13px;line-height:1.2;color:var(--suave)}
+.carne dd{font-size:28px;line-height:1}
+.sellos{display:flex;gap:7px}
+.sellos li{position:relative;width:44px;height:44px;border:2px dashed var(--raya);border-radius:50%}
+.sellos svg{position:absolute;left:-2px;top:-2px;width:44px;height:44px;opacity:0;transform:scale(1.5) rotate(8deg);transition:opacity .12s ease,transform .26s var(--sale)}
+.sellos .ya svg{opacity:1;transform:rotate(-12deg)}
+.vista{flex:1;min-height:0}
+.pista{display:flex;gap:12px;width:max-content;height:100%;padding:0 18px;will-change:transform}
+.paso{display:flex;flex-direction:column;width:min(82vw,400px);height:100%}
+.paso picture{display:block;flex:1;min-height:0}
+.paso img{width:100%;height:100%;object-fit:cover;border-radius:10px;background:#fff}
+.paso h3{margin-top:10px;font-size:20px}
+.paso p{min-height:2.9em;font-size:16px;line-height:1.45}
+.tuya{background:var(--tinta);color:#fff;padding:52px 0}
+.tuya form{margin-top:20px}
+.tuya .fila{display:grid;gap:12px}
 
-/* servicios: bento */
-.svc{display:grid;gap:18px;grid-template-columns:1.15fr 1fr 1fr}
-.s{background:#fff;border:1px solid var(--line);border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s}
-.s:hover{transform:translateY(-6px);box-shadow:0 26px 50px -24px rgba(31,42,55,.35)}
-.s:active{transform:scale(.99)}
-.s .ph{height:200px;overflow:hidden;background:var(--peach)}
-.s .ph img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
-.s:hover .ph img{transform:scale(1.07)}
-.s .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
-.s h3{margin:0;font-size:22px;font-weight:800}
-.s p{margin:0;color:var(--mut);line-height:1.55;font-size:17px}
-.s .pr{margin-top:auto;padding-top:10px;display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--g)}
-.s .pr a{font-size:16px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;min-height:44px;transition:transform .2s}
-.s .pr a:hover{transform:translateX(4px)}
-.s.big{grid-row:span 2}
-.s.big .ph{height:auto;flex:1;min-height:300px}
-.s.big h3{font-size:30px}
-.plan{grid-column:span 2;background:var(--g);color:#fff;border-radius:26px;padding:28px 30px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;position:relative;overflow:hidden;transition:transform .35s var(--ease)}
-.plan:hover{transform:translateY(-4px)}
-.plan:before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.07)}
-.plan>*{position:relative}
-.plan .pt{display:inline-block;background:var(--sun);color:var(--ink);font-weight:700;font-size:14px;padding:5px 12px;border-radius:999px}
-.plan h3{margin:12px 0 12px;font-size:25px;font-weight:800}.plan ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;color:#fff}.plan li:before{content:"";width:16px;height:16px;flex:none;display:inline-block;vertical-align:-2px;margin-right:6px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;color:var(--sun)}
-.plan .pp{text-align:center;display:flex;flex-direction:column;align-items:center;gap:2px}.plan .pp small{color:#fff}.plan .pp b{font-family:'Bricolage Grotesque',sans-serif;font-size:44px;line-height:1.05;margin-bottom:8px}
-.mini{display:grid;gap:14px;grid-template-columns:repeat(3,1fr);margin-top:18px}
-.m{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;display:flex;gap:14px;align-items:center;transition:transform .3s var(--ease),box-shadow .3s}
-.m:hover{transform:translateY(-3px);box-shadow:0 16px 30px -20px rgba(31,42,55,.4)}
-.m .ic{flex:none;width:48px;height:48px;border-radius:14px;background:var(--peach);display:flex;align-items:center;justify-content:center;font-size:22px}
-.m b{display:block}.m span{color:var(--g);font-weight:700;font-size:16px}
-.gbadge{display:inline-flex;align-items:center;gap:10px;margin-top:4px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:15px;color:var(--mut)}.gbadge b{font-size:20px;color:var(--ink)}.gbadge span:nth-child(2){color:#D99A00}
-
-/* firma: así cuidamos a tu mascota */
-.care{background:var(--deep);color:#fff;position:relative;overflow:hidden}
-.care:before{content:"";position:absolute;left:-120px;bottom:-160px;width:420px;height:420px;border-radius:50%;background:rgba(255,210,122,.06)}
-.care .kicker{color:var(--sun)}
-.care .sub{color:#CFE2D8}
-.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative;--p:0}
-.steps:before,.steps:after{content:"";position:absolute;left:12.5%;right:12.5%;top:27px;height:3px;border-radius:3px;background:rgba(255,255,255,.15)}
-.steps:after{background:var(--sun);transform-origin:left;transform:scaleX(var(--p))}
-.stp{position:relative;z-index:1;text-align:center;padding:0 6px}
-.stp .dot{width:56px;height:56px;margin:0 auto 20px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:22px;background:var(--deep);border:3px solid rgba(255,255,255,.25);color:#fff;transition:background .4s,border-color .4s,color .4s,transform .4s var(--ease)}
-.stp.on .dot{background:var(--sun);border-color:var(--sun);color:var(--deep);transform:scale(1.08)}
-.stp .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:22px 20px;transition:background .4s,transform .4s var(--ease),border-color .4s}
-.stp.on .card{background:rgba(255,255,255,.1);border-color:rgba(255,210,122,.4)}
-.stp .card:hover{transform:translateY(-4px)}
-.stp .em{font-size:30px;display:block;margin-bottom:8px}
-.stp h3{margin:0 0 8px;font-size:21px;font-weight:800}
-.stp p{margin:0;color:#D5E6DD;font-size:17px;line-height:1.6}
-.stats{margin-top:64px;border-top:1px solid rgba(255,255,255,.14);padding-top:44px}
-.stats-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin-bottom:26px}
-.stats-head h3{margin:0;font-size:24px;font-weight:800}
-.ex{display:inline-flex;align-items:center;gap:8px;background:var(--sun);color:var(--deep);font-weight:700;font-size:14px;padding:7px 14px;border-radius:999px}
-.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.nums div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:24px 18px;text-align:center;transition:transform .3s var(--ease)}
-.nums div:hover{transform:translateY(-4px)}
-.nums b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:clamp(34px,4vw,50px);line-height:1;color:var(--sun);margin-bottom:8px}
-.nums span{font-size:16px;color:#D5E6DD;font-weight:700}
-.stats-note{margin:18px 0 0;font-size:15px;color:#CFE2D8;text-align:center}
-
-/* nosotros */
-.about{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.collage{position:relative;height:520px}
-.collage img{position:absolute;object-fit:cover;border-radius:26px;box-shadow:0 20px 44px rgba(31,42,55,.16);background:var(--peach)}
-.c1{left:0;top:0;width:62%;height:78%}
-.c2{right:0;bottom:0;width:52%;height:58%;border:8px solid var(--mint)}
-.badge{position:absolute;left:44%;top:10%;background:var(--g);color:#fff;border-radius:22px;padding:16px 18px;text-align:center;box-shadow:0 16px 30px rgba(17,58,44,.35)}
-.badge b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:38px;line-height:1}
-.check{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
-.check li{display:flex;gap:12px;font-size:17px;line-height:1.5}
-.check li:before{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--g) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/15px no-repeat;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+/* precios */
+.precios{margin-top:30px;border-top:2px solid var(--tinta)}
+.precios a{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;gap:2px 18px;padding:18px 0;border-bottom:1px solid var(--raya);text-decoration:none;transition:transform .16s var(--sale);-webkit-tap-highlight-color:transparent}
+.precios a:active{transform:scale(.985)}
+.precios .n{font-size:20px;font-weight:700;line-height:1.3}
+.precios .d{color:var(--suave);font-size:16px;line-height:1.45;max-width:46ch}
+.precios .v{grid-column:2;grid-row:1/3;text-align:right;font-size:15px;line-height:1.25;color:var(--suave)}
+.precios .v b{display:block;color:var(--tinta);font-size:34px;line-height:1;white-space:nowrap}
+.precios u{display:block;margin-top:7px;color:var(--tinta);font-weight:700;font-size:16px;text-underline-offset:4px}
+.nota{margin-top:16px;color:var(--suave);font-size:15px}
+.nota .liga{color:var(--tinta)}
+.plan{margin-top:44px;background:var(--celeste);border:2px solid var(--tinta);border-radius:8px;padding:26px 20px}
+.plan h3{font-size:42px;line-height:.95}
+.plan li{display:flex;align-items:center;gap:10px;padding:5px 0;font-weight:600}
+.plan li svg{width:30px;height:30px;transform:rotate(-12deg);flex:none}
+.plan ul{margin:16px 0 18px}
+.cuesta{display:flex;align-items:baseline;gap:12px;margin-bottom:16px}
+.cuesta b{font-size:62px;line-height:.9}
+.plan .btn{width:100%}
 
 /* equipo */
-.team{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
-.vet{background:#fff;border-radius:26px;overflow:hidden;border:1px solid var(--line);text-align:center;transition:transform .35s var(--ease),box-shadow .35s}
-.vet:hover{transform:translateY(-6px);box-shadow:0 24px 44px -24px rgba(31,42,55,.35)}
-.vet .av{height:120px;background:linear-gradient(135deg,var(--peach),#FFD9B8);display:flex;align-items:flex-end;justify-content:center}
-.vet .av div{width:108px;height:108px;border-radius:50%;margin-bottom:-54px;border:6px solid #fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
-.vet .av img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
-.vet:hover .av img{transform:scale(1.08)}
-.vet .bd{padding:68px 20px 26px}
-.vet h3{margin:0 0 4px;font-size:21px;font-weight:800}.vet p{margin:0;color:var(--mut);font-size:17px}
-.tags{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin-top:12px}
-.tags span{background:var(--mint);color:var(--g);font-size:14px;font-weight:700;padding:5px 10px;border-radius:999px}
+.equipo{background:var(--celeste)}
+.gente{display:flex;gap:14px;margin:28px -18px 0;padding:0 18px 6px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:18px;scrollbar-width:none}
+.gente::-webkit-scrollbar{display:none}
+.gente li{flex:0 0 min(70vw,290px);scroll-snap-align:start}
+.gente img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:#fff}
+.gente h3{margin-top:12px}
+.gente p{font-size:16px;line-height:1.45}
 
 /* opiniones */
-.reviews{display:grid;gap:18px;grid-template-columns:1.3fr 1fr 1fr}
-.r{background:#fff;border-radius:26px;padding:28px;border:1px solid var(--line);display:flex;flex-direction:column;gap:14px;transition:transform .35s var(--ease)}
-.r:hover{transform:translateY(-4px)}
-.r:first-child{background:var(--deep);border-color:var(--deep);color:#fff}
-.r:first-child p{font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:23px;line-height:1.3}
-.r:first-child .stars{color:var(--sun)}.r:first-child .who small{color:#CFE2D8}.r:first-child .who div{background:#fff}
-.r p{margin:0;font-size:17px;line-height:1.6}
-.r .who{display:flex;gap:12px;align-items:center;margin-top:auto}
-.r .who div{width:44px;height:44px;border-radius:50%;background:var(--peach);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--ink)}
-.r .who small{display:block;color:var(--mut)}
-.note-ex{font-size:15px;color:var(--mut);text-align:center;margin-top:18px}
+.principal{margin-top:26px}
+.principal p{font-size:clamp(34px,4.8vw,62px);line-height:1.02;text-wrap:balance}
+cite{display:block;margin-top:12px;font-style:normal;font-weight:700}
+cite span{font-weight:400;color:var(--suave)}
+.otras{display:grid;gap:22px;margin-top:34px;padding-top:26px;border-top:1px solid var(--raya)}
 
-/* galería */
-.gal{display:grid;gap:14px;grid-template-columns:2fr 1fr 1fr;grid-template-rows:230px 230px}
-.gal img{width:100%;height:100%;object-fit:cover;border-radius:22px;background:var(--peach);transition:transform .6s var(--ease),filter .4s}
-.gal img:hover{transform:scale(1.03)}
-.gal .big{grid-row:span 2}
-
-/* citas */
-.book{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:start}
-.info{display:grid;gap:14px;margin-top:8px}
-.info div{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px 18px;line-height:1.5}
-.info .ic{flex:none;width:42px;height:42px;border-radius:12px;background:var(--peach);display:flex;align-items:center;justify-content:center;font-size:20px}
-.info b{display:block}
-form{background:#fff;border:1px solid var(--line);border-radius:30px;padding:32px;display:grid;gap:14px;box-shadow:0 30px 70px -30px rgba(31,42,55,.25)}
-form h3{margin:0;font-size:24px;font-weight:800}
-label{font-weight:700;font-size:16px;display:grid;gap:6px}
-input,select,textarea{font:inherit;font-size:17px;padding:13px 14px;min-height:48px;border:1.5px solid #E2D9C6;border-radius:14px;background:var(--bg);color:var(--ink);transition:border-color .2s,box-shadow .2s;width:100%;min-width:0}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--o);box-shadow:0 0 0 4px rgba(232,116,59,.18)}
-.row{display:grid;gap:14px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0}
-.chips label{display:inline-flex;align-items:center;min-height:44px;padding:9px 16px;border:1.5px solid #E2D9C6;border-radius:999px;cursor:pointer;font-weight:700;font-size:16px;transition:background .2s,border-color .2s,color .2s,transform .15s}
-.chips label:active{transform:scale(.94)}
-.chips input:checked+label{background:var(--g);border-color:var(--g);color:#fff}
-.chips input:focus-visible+label{outline:3px solid var(--o);outline-offset:2px}
-.note{font-size:15px;color:var(--mut);margin:0;text-align:center}
-.hint{font-size:16px;color:var(--mut);margin:-6px 0 0;line-height:1.45}.hint b{color:#C8261A}
-.map{width:100%;height:320px;border:0;border-radius:26px;margin-top:22px}
-
-details{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin-bottom:12px;transition:box-shadow .25s,transform .25s var(--ease)}
-details:hover{transform:translateY(-2px)}
-details[open]{box-shadow:0 16px 34px -18px rgba(31,42,55,.3)}
-summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:44px;align-items:center}
+/* cita */
+.cita{background:var(--celeste)}
+.cita .dos{display:grid;gap:30px}
+#t-cita{overflow-wrap:anywhere}
+.datos{display:grid;gap:14px;margin-top:22px}
+.datos dt{font-weight:700}
+.mapa summary{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;cursor:pointer;list-style:none}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:var(--o2);font-size:26px;line-height:1;transition:transform .25s var(--ease)}
-details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--mut);line-height:1.6;margin:12px 0 0}
+.mapa iframe{display:block;width:100%;height:260px;border:0;border-radius:8px;margin-top:6px;background:#fff}
+#f{display:grid;gap:18px;background:#fff;border:2px solid var(--tinta);border-radius:8px;padding:22px 18px}
+label,legend{display:block;padding:0;font-weight:700}
+label small{font-weight:400;font-size:15px;color:var(--suave)}
+input,select,textarea{display:block;width:100%;min-width:0;min-height:50px;margin-top:6px;padding:11px 13px;border:1.5px solid #6F83B0;border-radius:8px;background:#fff;color:var(--tinta);font:400 17px/1.4 "Sofia Sans",system-ui,sans-serif;caret-color:var(--naranja)}
+::placeholder{color:#5A6C9A;opacity:1}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--naranja);outline-offset:1px}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+.chips{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.chips input{position:absolute;opacity:0;width:1px;height:1px;min-height:0;margin:0;padding:0}
+.chips label{display:flex;align-items:center;justify-content:center;min-height:50px;border:1.5px solid #6F83B0;border-radius:8px;cursor:pointer;transition:transform .16s var(--sale)}
+.chips label:active{transform:scale(.97)}
+.chips input:checked+label{background:var(--tinta);border-color:var(--tinta);color:#fff}
+.chips input:focus-visible+label{outline:3px solid var(--naranja);outline-offset:2px}
+.par{display:grid;gap:18px}
+.acepto{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:start;font-weight:400;font-size:16px;min-height:44px}
+.acepto input{width:26px;height:26px;min-height:0;margin:0;padding:0;accent-color:var(--tinta)}
+.mini{font-size:15px;color:var(--suave)}
 
-.final{position:relative;border-radius:34px;overflow:hidden;color:#fff;padding:80px 56px;background:var(--deep)}
-.final img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.4;transition:transform 1.2s var(--ease)}
-.final:hover img{transform:scale(1.04)}
-.final:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,32,24,.85),rgba(10,32,24,.2))}
-.final .in{position:relative;z-index:1;max-width:560px}
-.final h2{font-size:clamp(32px,4.4vw,54px);margin:0 0 12px;font-weight:800;line-height:1.02}
-.final p{font-size:18px;margin:0 0 26px;color:#EEF4F0}
+/* preguntas */
+.faq{margin-top:26px;border-top:2px solid var(--tinta)}
+.faq details{border-bottom:1px solid var(--raya)}
+.faq summary{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:62px;padding:12px 0;font-size:19px;line-height:1.3;font-weight:700;cursor:pointer;list-style:none}
+.faq summary svg{transition:transform .2s var(--sale)}
+.faq details[open] summary svg{transform:rotate(45deg)}
+.faq p{padding:0 38px 20px 0;max-width:62ch;color:var(--suave)}
 
-footer{background:var(--ink);color:#C9D1DB;padding:60px 0 28px;font-size:17px;margin-top:100px;line-height:1.7}
-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
-footer h4{color:#fff;margin:0 0 12px;font-size:18px;font-family:'Bricolage Grotesque',sans-serif;font-weight:800}
-footer a{text-decoration:none;display:inline-block;padding:3px 0}footer a:hover{color:#fff}
-.credit{border-top:1px solid #374151;margin-top:36px;padding-top:20px;font-size:15px;text-align:center}
-.credit a{color:var(--sun);font-weight:700}
+.cierre{background:var(--tinta);color:#fff;padding:56px 0}
+.cierre .btn{margin-top:22px;width:100%}
+footer{padding:36px 0 110px;font-size:16px}
+footer .pie{display:grid;gap:24px}
+footer .ligas{display:flex;flex-wrap:wrap;gap:0 24px}
+.credito{margin-top:18px;font-size:15px;color:var(--suave)}
+.credito a{display:inline-flex;min-height:44px;align-items:center;font-weight:700;color:var(--tinta)}
 
-.sos{position:fixed;left:18px;bottom:24px;z-index:40;background:#C8261A;color:#fff;font-weight:700;font-size:15px;padding:12px 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;text-decoration:none;box-shadow:0 10px 24px rgba(200,38,26,.35);transition:transform .2s}
-.sos:active{transform:scale(.95)}
-.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;width:62px;height:62px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,0,0,.25);animation:ring 3s infinite;transition:transform .2s}
-.wa-float:hover{transform:scale(1.06)}.wa-float:active{transform:scale(.94)}
-.wa-float svg{width:32px;height:32px;fill:#fff}
-@keyframes ring{0%,100%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 0 rgba(37,211,102,.5)}50%{box-shadow:0 10px 28px rgba(0,0,0,.25),0 0 0 14px rgba(37,211,102,0)}}
+/* barra de abajo en celular: aparece cuando el botón principal ya no se ve */
+.abajo{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;grid-template-columns:1fr auto;gap:10px;padding:9px 14px calc(9px + env(safe-area-inset-bottom));background:#fff;border-top:1px solid var(--raya);transition:transform .24s var(--sale),visibility 0s}
+.abajo.no{transform:translateY(102%);visibility:hidden;transition:transform .18s var(--sale),visibility 0s .18s}
+.abajo .btn{min-height:52px;padding:0 18px}
+.abajo .u{background:#fff;color:var(--tinta);border:2px solid var(--tinta)}
 
-.rv{opacity:0;transform:translateY(26px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.rv.in{opacity:1;transform:none}
-.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+.lr{width:min(420px,calc(100vw - 36px));padding:26px 22px;border:2px solid var(--tinta);border-radius:8px;color:var(--tinta);background:#fff}
+.lr::backdrop{background:rgba(10,24,56,.6)}
+.lr h2{font-size:38px}
+.lr p{margin:10px 0 20px}
 
-@media(max-width:960px){
-.links{display:none}
-.burger{display:inline-block}
-.hero .wrap{flex-direction:column;align-items:flex-start}
-.floats{flex-direction:row;flex-wrap:wrap;align-items:flex-start}.f2{margin-right:0}
-.svc{grid-template-columns:1fr 1fr}.s.big{grid-column:span 2;grid-row:auto}.s.big .ph{min-height:240px;flex:none;height:240px}.plan{grid-column:span 2}
-.mini{grid-template-columns:1fr}
-.steps{grid-template-columns:1fr;gap:16px;padding-left:72px}
-.steps:before,.steps:after{left:27px;right:auto;top:28px;bottom:28px;width:3px;height:auto}
-.steps:after{transform-origin:top;transform:scaleY(var(--p))}
-.stp{text-align:left;padding:0}
-.stp .dot{position:absolute;left:-72px;top:0;margin:0}
-.nums{grid-template-columns:1fr 1fr}
-.about,.book{grid-template-columns:1fr}.about .collage{order:1}
-.team,.reviews{grid-template-columns:1fr}.r:first-child{grid-column:auto}
-.gal{grid-template-columns:1fr 1fr;grid-template-rows:200px 160px 160px}.gal .big{grid-column:span 2;grid-row:auto}
-.collage{height:380px}
-footer .cols{grid-template-columns:1fr 1fr}
-section{padding:70px 0}
-.final{padding:52px 28px}
-.vet{display:flex;align-items:center;text-align:left}.vet .av{height:auto;background:none;padding:20px 0 20px 20px}.vet .av div{width:76px;height:76px;margin:0;border:0}.vet .bd{padding:18px 20px}.vet .tags{justify-content:flex-start}
+@media (hover:hover) and (pointer:fine){
+.btn:hover{background:#0C2250}
+.btn.p:hover{background:#9A3309}
+.precios a:hover .n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.nav a:not(.btn):hover,.urge a:hover{color:var(--naranja)}
 }
-@media(max-width:560px){
-.wrap{padding:0 18px}
-.nav,header.fix .nav{padding-left:18px;padding-right:18px}
-.hero{background:#0f2a20}
-.hero picture{bottom:auto;height:360px}
-.hero picture img{object-position:50% 0}
-.hero:after{background:linear-gradient(180deg,rgba(10,32,24,.55) 0,rgba(10,32,24,0) 90px,rgba(15,42,32,0) 270px,rgba(15,42,32,.93) 335px,#0f2a20 360px)}
-.hero .wrap{padding-top:300px;padding-bottom:92px;gap:22px}
-h1{font-size:40px}
-.lead{font-size:17px;margin-bottom:24px}
-.cta .btn{flex:1 1 auto;padding:14px 18px}
-.proof{margin-top:24px}
-.floats{display:none}
-.svc{grid-template-columns:1fr}.s.big,.plan{grid-column:auto}
-.plan{padding:24px}
-.nums div{padding:20px 10px}
-.row{grid-template-columns:1fr}
-form{padding:24px 20px}
-footer .cols{grid-template-columns:1fr}
-.urg .btn{width:100%}
-/* botones flotantes: aparecen recién al bajar, para no tapar el hero */
-.sos,.wa-float{transition:opacity .3s,transform .3s,visibility 0s}
-body:not(.flt) .sos,body:not(.flt) .wa-float{opacity:0;visibility:hidden;transform:translateY(16px);pointer-events:none;transition:opacity .3s,transform .3s,visibility 0s .3s}
+@media (max-width:359px){.sellos li,.sellos svg{width:36px;height:36px}}
+
+@media (min-width:861px){
+:root{--barra:72px}
+.ancho{padding:0 40px}
+section{padding:120px 0}
+.abre,.menu,.abajo{display:none}
+.nav{display:flex;align-items:center;gap:28px;font-weight:600}
+.nav a:not(.btn){display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.nav .btn{min-height:46px;padding:0 20px;font-size:17px}
+.inicio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(calc(100svh - 106px),860px)}
+.inicio figure{order:2;height:auto;min-height:560px}
+.inicio figure picture{position:absolute;inset:0}
+.inicio figure img{object-position:50% 40%}
+.sello-foto{right:auto;left:-58px;bottom:56px;width:150px}
+.texto{align-self:center;padding:40px 70px 40px max(40px,calc((100vw - 1240px)/2 + 40px))}
+h1{font-size:clamp(72px,8.1vw,124px)}
+.que{margin-top:24px;min-height:0;font-size:21px}
+.pt,.pr{display:inline}
+.hora{margin:8px 0 28px;font-size:18px}
+.texto .btn{width:auto;min-width:260px;min-height:60px;font-size:20px}
+.urge{justify-content:flex-start;margin-top:12px;font-size:17px}
+.fijo{display:grid;grid-template-columns:minmax(320px,34%) minmax(0,1fr);grid-template-rows:minmax(0,1fr);gap:56px;align-items:center;padding:calc(var(--barra) + 44px) 0 52px max(40px,calc((100vw - 1240px)/2 + 40px))}
+.cabeza{padding:0}
+.cabeza h2{font-size:clamp(60px,6.4vw,96px)}
+.carne{flex-direction:column;align-items:stretch;gap:16px;margin-top:30px;padding:20px 22px;max-width:380px}
+.carne dl{flex:none}
+.carne dt{font-size:15px}
+.carne dd{font-size:46px}
+.sellos{gap:12px}
+.sellos li,.sellos svg{width:68px;height:68px}
+.vista{height:100%;overflow:hidden;overflow:clip;border-radius:10px 0 0 10px}
+.pista{gap:22px;padding:0 60px 0 0}
+.paso{width:min(34vw,620px)}
+.paso h3{font-size:26px;margin-top:16px}
+.paso p{font-size:18px}
+.tuya{padding:80px 0}
+.tuya form{margin-top:0}
+.tuya .ancho{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end}
+.tuya .fila{grid-template-columns:1fr auto;align-items:end}
+.oferta{display:grid;grid-template-columns:minmax(0,1fr) 400px;gap:80px;align-items:start}
+.oferta .plan{margin-top:30px;padding:34px 32px}
+.plan h3{font-size:56px}
+.precios a{padding:22px 0}
+.precios .n{font-size:23px}
+.precios .v b{font-size:42px}
+.gente{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin:44px 0 0;padding:0;overflow:visible}
+.otras{grid-template-columns:1fr 1fr;gap:60px;margin-top:54px;padding-top:36px}
+.principal p{max-width:19em}
+.cita .dos{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:80px;align-items:start}
+#f{padding:34px 32px}
+.par{grid-template-columns:1fr 1fr}
+.preg{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:80px;align-items:start}
+.faq{margin-top:8px}
+.cierre{padding:84px 0}
+.cierre .ancho{display:flex;align-items:end;justify-content:space-between;gap:40px}
+.cierre .btn{width:auto;margin:0;min-height:60px;min-width:240px}
+footer{padding:48px 0}
+footer .pie{grid-template-columns:1.2fr 1fr auto}
 }
-@media(max-width:420px){header .acts>.btn{display:none}}
+/* sin movimiento o sin JavaScript: las cuatro fotos quietas, una tras otra */
 @media (prefers-reduced-motion:reduce){
-html{scroll-behavior:auto}
-*,*:before,*:after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
-.rv{opacity:1;transform:none}
-.hero picture img{transform:scaleX(-1)}
+*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
 }
-.i{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.i.s{width:15px;height:15px;vertical-align:-2px;margin-right:2px}
-.float .ic .i,.m .ic .i,.info .ic .i,.stp .em .i{width:24px;height:24px;color:var(--g)}.m .ic .i{color:var(--o2)}.stp .em .i{color:var(--sun)}footer h4 .i{color:var(--o)}
-.lr{border:0;border-radius:22px;padding:30px 26px 24px;max-width:min(420px,calc(100vw - 40px));background:#FFFDF8;color:#1F2A37;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);text-align:center}.lr::backdrop{background:rgba(10,12,14,.6)}.lr .ico{width:54px;height:54px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:color-mix(in srgb,#1E7A5A 14%,transparent);color:#1E7A5A}.lr .ico .i{width:26px;height:26px}.lr h3{margin:0 0 8px;font-size:21px;line-height:1.25;color:#1F2A37}.lr p{margin:0 0 20px;font-size:17px;line-height:1.55;opacity:.85}.lr button{min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#1E7A5A;color:#fff;font:inherit;font-weight:700;cursor:pointer}.lr button:focus-visible{outline:3px solid #1E7A5A;outline-offset:3px}@media (prefers-reduced-motion:no-preference){.lr[open]{animation:lrIn .25s cubic-bezier(.2,.8,.2,1)}@keyframes lrIn{from{opacity:0;transform:translateY(12px) scale(.97)}}}
-/* Guía de diseño nuByte: cortes de línea, zonas de toque y textos largos */
-h1,h2,h3{text-wrap:balance}
-p,li,blockquote{text-wrap:pretty}
-h3,h4{line-height:1.2}
-.r:first-child p{line-height:1.4}
-.demo-bar a{display:inline-block;padding:13px 0;margin:-13px 0}
-.links a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px;padding:0}
-.links a:after{bottom:7px}
-footer .cols a{display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:0}
-.credit a{display:inline-block;padding:12px 0;margin:-12px 0}
-.credit [data-lr]{display:flex;width:max-content;align-items:center;gap:8px;min-height:44px;padding:0;margin:0}
-.credit{text-align:left;padding-right:max(0px,calc(100% - 500px));line-height:1.6}
-.note,.note-ex,.lr p{text-align:left}
-footer{line-height:1.6}
-body{font-size:17px;line-height:1.5}
-.center .sub{max-width:560px;margin-left:0}.lr .sub{margin-left:0}
-.faces,.faces img{flex:none}
-svg.s{background:none;border:0;border-radius:0;box-shadow:none;overflow:visible}
-.stp .card{text-align:left}
-
-.stats-note{text-align:left}.note{max-width:54ch}
+@media (prefers-reduced-motion:reduce),(scripting:none){
+.visita,.fijo{height:auto}
+.fijo{position:static;padding-top:56px;padding-bottom:56px;align-items:start}
+.fijo,.cabeza{align-items:stretch}
+.pista{display:grid;width:auto;height:auto;gap:30px;transform:none!important}
+.paso{width:100%;height:auto}
+.paso img{height:auto;aspect-ratio:4/5}
+.sellos svg{opacity:1;transform:rotate(-12deg)}
+}
+@media (min-width:861px) and (prefers-reduced-motion:reduce),(min-width:861px) and (scripting:none){.pista{grid-template-columns:1fr 1fr}.fijo{align-items:start}}
+@media (scripting:none){.abre{display:none}}
 </style>
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-cat" viewBox="0 0 24 24"><path d="M12 5c.7 0 1.4.1 2 .3 1.8-2 5-2.8 6.4-2.3 1.4.6-.4 7-.4 7 .6 1.1 1 2.2 1 3.4C21 17.9 17 21 12 21s-9-3-9-7.6c0-1.2.5-2.4 1-3.4 0 0-1.9-6.4-.5-7 1.4-.6 4.7.2 6.5 2.2A9 9 0 0 1 12 5Z"/><path d="M8 14v.5"/><path d="M16 14v.5"/><path d="M11.25 16.25h1.5L12 17z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-cross" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8"/><path d="M8 12h8"/></symbol><symbol id="i-dog" viewBox="0 0 24 24"><path d="M11.25 16.25h1.5L12 17z"/><path d="M16 14v.5"/><path d="M4.4 11.2A13 13 0 0 0 4 14.6C4 18.7 7.6 21 12 21s8-2.3 8-6.4a11.7 11.7 0 0 0-.5-3.3"/><path d="M8 14v.5"/><path d="M8.5 8.5c-.4 1-1.1 2-2.3 2.5-1.9.7-3.6-.3-3.7-1-.1-1 1.2-6.5 4-7 1.9-.3 3.7.8 3.7 2.2A7.5 7.5 0 0 1 14 5.3c0-1.4 1.8-2.6 3.8-2.3 2.8.5 4.1 6 4 7-.1.7-1.7 1.7-3.7 1-1.2-.5-1.8-1.5-2.2-2.5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10a2 2 0 0 1 .7-1.5l7-6a2 2 0 0 1 2.6 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 21v-8a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v8"/></symbol><symbol id="i-micro" viewBox="0 0 24 24"><path d="M6 18h8"/><path d="M3 22h18"/><path d="M14 22a7 7 0 1 0 0-14h-1"/><path d="M9 14h2"/><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"/><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"/></symbol><symbol id="i-paw" viewBox="0 0 24 24"><circle cx="11" cy="4" r="2"/><circle cx="18" cy="8" r="2"/><circle cx="20" cy="16" r="2"/><path d="M9 10a5 5 0 0 1 5 5v3.5a3.5 3.5 0 0 1-6.8 1C6.5 17.5 6.5 17.5 4.5 16.8A3.5 3.5 0 0 1 5.5 10Z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-rabbit" viewBox="0 0 24 24"><path d="M13 16a3 3 0 0 1 2.2 5"/><path d="M18 12h.01"/><path d="M18 21h-8a4 4 0 0 1-4-4 7 7 0 0 1 7-7h.2L9.6 6.4a1 1 0 1 1 2.8-2.8L15.8 7h.2c3.3 0 6 2.7 6 6v1a2 2 0 0 1-2 2h-1a3 3 0 0 0-3 3"/><path d="M20 8.5V4a2 2 0 1 0-4 0v3"/><path d="M7.6 12.5a3 3 0 1 0-1.6 4.3"/></symbol><symbol id="i-siren" viewBox="0 0 24 24"><path d="M7 18v-6a5 5 0 1 1 10 0v6"/><path d="M5 21a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-1a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2z"/><path d="M21 12h1"/><path d="M18.5 4.5 18 5"/><path d="M2 12h1"/><path d="M12 2v1"/><path d="m4.9 4.9.7.7"/><path d="M12 12v6"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2 2 0 0 0 1.6 1.2l5.2.7a.5.5 0 0 1 .3.9l-3.8 3.7a2 2 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2 2 0 0 0-2 0L6.4 21a.5.5 0 0 1-.8-.6l.9-5.1a2 2 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.7a2 2 0 0 0 1.6-1.2z"/></symbol><symbol id="i-steth" viewBox="0 0 24 24"><path d="M11 2v2"/><path d="M5 2v2"/><path d="M5 3H4a2 2 0 0 0-2 2v4a6 6 0 0 0 12 0V5a2 2 0 0 0-2-2h-1"/><path d="M8 15a6 6 0 0 0 12 0v-3"/><circle cx="20" cy="10" r="2"/></symbol><symbol id="i-syringe" viewBox="0 0 24 24"><path d="m18 2 4 4"/><path d="m17 7 3-3"/><path d="M19 9 8.7 19.3a2.4 2.4 0 0 1-3.4 0l-.6-.6a2.4 2.4 0 0 1 0-3.4L15 5"/><path d="m9 11 4 4"/><path d="m5 19-3 3"/><path d="m14 4 6 6"/></symbol><symbol id="i-timer" viewBox="0 0 24 24"><path d="M10 2h4"/><path d="m12 14 3-3"/><circle cx="12" cy="14" r="8"/></symbol></defs></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="sello" viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#fff" stroke="#14306B" stroke-width="3.5"/><circle cx="32" cy="32" r="24.5" fill="none" stroke="#14306B" stroke-width="1.5"/><g fill="#14306B"><ellipse cx="32" cy="39" rx="9" ry="7.5"/><circle cx="20.5" cy="29.5" r="4.2"/><circle cx="27.5" cy="22" r="4.2"/><circle cx="36.5" cy="22" r="4.2"/><circle cx="43.5" cy="29.5" r="4.2"/></g></symbol>
+<symbol id="mas" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+</defs></svg>
 
-<div class="demo-bar"><b>Demo</b> de un negocio inventado. ¿Quieres una página así? <a href="https://denis-tumbay-web.vercel.app">Habla con nuByte</a></div>
+<div class="demo">Demo de un negocio inventado. <a href="https://denis-tumbay-web.vercel.app">Quiero una así</a></div>
 
-<header id="hd">
-<div class="wrap nav">
-<a class="logo" href="/" aria-label="Huellitas, ir al inicio">
-<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#E8743B"/><g fill="#fff"><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="28" r="5"/><circle cx="27" cy="20" r="5"/><circle cx="37" cy="20" r="5"/><circle cx="45" cy="28" r="5"/></g></svg>
-Huellitas</a>
-<nav class="links" aria-label="Secciones"><a href="#servicios">Servicios</a><a href="#cuidado">Así atendemos</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#opiniones">Opiniones</a><a href="#citas">Citas</a></nav>
-<div class="acts">
-<a class="btn btn-o" href="#citas">Reservar cita</a>
-<button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span></button>
-</div>
+<header>
+<div class="ancho">
+<a class="marca" href="/" aria-label="Huellitas, ir al inicio"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="32" fill="#E8743B"/><g fill="#fff"><ellipse cx="32" cy="40" rx="11" ry="9"/><circle cx="19" cy="28" r="5"/><circle cx="27" cy="20" r="5"/><circle cx="37" cy="20" r="5"/><circle cx="45" cy="28" r="5"/></g></svg>Huellitas</a>
+<nav class="nav" aria-label="Secciones"><a href="#visita">La primera visita</a><a href="#precios">Precios</a><a href="#equipo">Equipo</a><a href="#opiniones">Opiniones</a><a href="#preguntas">Preguntas</a><a class="btn p" href="#citas">Agendar cita</a></nav>
+<button class="abre" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
 </div>
 </header>
-<nav class="mnav" id="mnav" aria-label="Menú" hidden>
-<a href="#servicios">Servicios</a><a href="#cuidado">Así atendemos</a><a href="#nosotros">Nosotros</a><a href="#equipo">Equipo</a><a href="#opiniones">Opiniones</a><a href="#citas">Citas</a>
-<a class="btn btn-o" href="#citas">Reservar cita</a>
-</nav>
+<nav class="menu" id="menu" aria-label="Menú"><a class="grande" href="#visita">La primera visita</a><a class="grande" href="#precios">Precios</a><a class="grande" href="#equipo">Equipo</a><a class="grande" href="#opiniones">Opiniones</a><a class="grande" href="#preguntas">Preguntas</a><a class="btn p" href="#citas">Agendar cita</a></nav>
 
-<div class="hero">
-<picture>
-<source media="(max-width:560px)" srcset="https://images.unsplash.com/photo-1450778869180-41d0601e046e?rect=380,0,1776,1704&w=800&h=768&fit=crop&q=62&auto=format">
-<img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1680&q=55&auto=format" alt="Perro y gato juntos" fetchpriority="high">
-</picture>
-<div class="wrap">
-<div class="txt">
-<span class="pill rv"><i></i>Abierto hoy · Urgencias 24 h</span>
-<h1 class="rv d1">Cuidamos a tu mascota como <span>parte de la familia<svg viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 10 Q50 2 100 8 T198 6" stroke="#FFD27A" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7"/></svg></span></h1>
-<p class="lead rv d2">Consultas, vacunas, cirugías y peluquería en Huánuco, con veterinarios que aman lo que hacen. Reserva tu cita en 1 minuto por WhatsApp.</p>
-<div class="cta rv d3">
-<a class="btn btn-o" href="#citas">Reservar cita <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-<a class="btn btn-glass" href="#servicios">Ver servicios</a>
-</div>
-<div class="proof rv d3">
-<div class="faces">
-<img src="https://images.unsplash.com/photo-1583795128727-6ec3642408f8?w=120&h=120&fit=crop&q=70&auto=format" alt="Gato atigrado atendido en Huellitas">
-<img src="https://images.unsplash.com/photo-1543606818-2e9bf5e642f3?w=120&h=120&fit=crop&q=70&auto=format" alt="Perro boston terrier atendido en Huellitas">
-<img src="https://images.unsplash.com/photo-1509205477838-a534e43a849f?w=120&h=120&fit=crop&q=70&auto=format" alt="Perro y gato atendidos en Huellitas">
-</div>
-<div><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><b>+3,000 mascotas atendidas</b><small>Familias de todo Huánuco confían en nosotros</small></div>
-</div>
-</div>
-<div class="floats rv d3">
-<div class="float f1"><div class="ic" style="background:#E4F3EC"><svg class="i" aria-hidden="true"><use href="#i-syringe"/></svg></div><div><b>Vacunas al día</b>Te recordamos cada fecha</div></div>
-<div class="float f2"><div class="ic" style="background:#FFE9D6"><svg class="i" aria-hidden="true"><use href="#i-timer"/></svg></div><div><b>Sin colas</b>Reserva por WhatsApp</div></div>
-</div>
+<main>
+<div class="inicio">
+<figure>
+<!-- FOTO 1 de Toby (temporal: Unsplash) -->
+<picture><source media="(max-width:860px)" srcset="/img/toby-camilla-m.webp" width="780" height="660"><img src="/img/toby-camilla-d.webp" width="1440" height="1440" alt="Perro pequeño color canela sobre la camilla, sostenido con cuidado por dos manos" fetchpriority="high"></picture>
+<svg class="sello-foto" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#fff"/><g fill="none" stroke="#14306B"><circle cx="60" cy="60" r="53" stroke-width="4"/><circle cx="60" cy="60" r="35" stroke-width="2"/></g><path id="arr" d="M19 60a41 41 0 0 1 82 0" fill="none"/><path id="aba" d="M12 60a48 48 0 0 0 96 0" fill="none"/><g fill="#14306B" font-family="Sofia Sans,sans-serif" font-weight="700" font-size="12" text-anchor="middle"><text><textPath href="#arr" startOffset="50%">Vacunas al día</textPath></text><text><textPath href="#aba" startOffset="50%">Huellitas, Huánuco</textPath></text></g><g fill="#14306B"><ellipse cx="60" cy="68" rx="10" ry="8"/><circle cx="48" cy="57" r="4.5"/><circle cx="55" cy="49" r="4.5"/><circle cx="65" cy="49" r="4.5"/><circle cx="72" cy="57" r="4.5"/></g></svg>
+</figure>
+<div class="texto">
+<h1><span>Tranqui, Toby. </span><span>Aquí te revisan </span><span>con calma.</span></h1>
+<p class="que">Veterinaria en la Plaza de Armas, Huánuco <span class="pt">· </span><span class="pr">Consulta desde S/&nbsp;40</span></p>
+<p class="hora"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="estado">Lunes a sábado, 9 a. m. a 8 p. m.</span></p>
+<a class="btn p" id="principal" href="#citas">Agendar cita</a>
+<div class="urge">¿Es urgencia? <a class="liga" href="https://wa.me/51900202072?text=URGENCIA%3A%20mi%20mascota%20necesita%20atenci%C3%B3n%20ahora.%20%C2%BFPueden%20recibirnos%3F%0A%0A(Mensaje%20enviado%20desde%20la%20demo%20de%20nuByte)" target="_blank" rel="noopener">Escríbenos ahora, 24 horas</a></div>
 </div>
 </div>
 
-<div class="urg">
-<div class="wrap">
-<div><strong><svg class="i" aria-hidden="true"><use href="#i-siren"/></svg> ¿Urgencia con tu mascota?</strong><br>Atendemos emergencias las 24 horas, todos los días.</div>
-<a class="btn" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">Escribir a urgencias</a>
+<section class="visita" id="visita" aria-labelledby="t-visita">
+<div class="fijo">
+<div class="cabeza">
+<h2 id="t-visita">La primera visita de Toby</h2>
+<div class="carne"><dl><dt>Carné de</dt><dd class="grande">Toby</dd></dl><ol class="sellos" aria-hidden="true"><li><svg><use href="#sello"/></svg></li><li><svg><use href="#sello"/></svg></li><li><svg><use href="#sello"/></svg></li><li><svg><use href="#sello"/></svg></li></ol></div>
 </div>
-</div>
-
-<section id="servicios">
-<div class="wrap">
-<div class="center">
-<span class="kicker rv">Servicios</span>
-<h2 class="h2 rv d1">Todo lo que tu mascota necesita</h2>
-<p class="sub rv d2">En un solo lugar y con precios claros. El precio final depende del tamaño y estado de tu mascota.</p>
-</div>
-<div class="svc">
-<div class="s big rv"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1770836037793-95bdbf190f71?w=800&q=66&auto=format" alt="Consulta veterinaria"></div><div class="bd"><h3>Consulta general</h3><p>Revisión completa, diagnóstico y tratamiento para perros y gatos.</p><div class="pr">Desde S/ 40<a href="#citas">Reservar →</a></div></div></div>
-<div class="s rv d1"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1770836037275-38b44e4b101f?w=700&q=66&auto=format" alt="Vacunación"></div><div class="bd"><h3>Vacunas y desparasitación</h3><p>Calendario completo, carné de vacunas y recordatorios por WhatsApp.</p><div class="pr">Desde S/ 35<a href="#citas">Reservar →</a></div></div></div>
-<div class="s rv d2"><div class="ph"><img loading="lazy" src="https://images.unsplash.com/photo-1772437883387-8076cf660c65?w=700&q=66&auto=format" alt="Baño y peluquería"></div><div class="bd"><h3>Baño y peluquería</h3><p>Baño medicado, corte de pelo y uñas. Sale feliz, limpio y perfumado.</p><div class="pr">Desde S/ 30<a href="#citas">Reservar →</a></div></div></div>
-<div class="plan rv d2"><div><span class="pt">Plan Cachorro</span><h3>Todo su primer año, en un solo paquete</h3><ul><li>3 vacunas + carné</li><li>3 desparasitaciones</li><li>1 baño de regalo</li><li>Recordatorios por WhatsApp</li></ul></div><div class="pp"><small>Precio cerrado</small><s>S/ 165</s><b>S/ 139</b><a class="btn btn-o" href="#citas">Reservar cita</a></div></div>
-</div>
-<div class="mini">
-<div class="m rv"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-cross"/></svg></div><div><b>Cirugías y esterilización</b><span>Desde S/ 180</span></div></div>
-<div class="m rv d1"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-micro"/></svg></div><div><b>Laboratorio y ecografía</b><span>Resultados el mismo día</span></div></div>
-<div class="m rv d2"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-bag"/></svg></div><div><b>Farmacia y alimentos</b><span>Consulta stock</span></div></div>
-</div>
-</div>
-</section>
-
-<section id="cuidado" class="care">
-<div class="wrap">
-<div class="center">
-<span class="kicker rv">Paso a paso</span>
-<h2 class="h2 rv d1">Así cuidamos a tu mascota</h2>
-<p class="sub rv d2">Desde que llegas hasta que vuelve a casa, sabes qué pasa en cada momento de su consulta.</p>
-</div>
-<ol class="steps" id="steps">
-<li class="stp"><span class="dot">1</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg></span><h3>Te recibimos</h3><p>Llegas con tu cita reservada por WhatsApp, sin colas. Registramos a tu mascota y su historial.</p></div></li>
-<li class="stp"><span class="dot">2</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-steth"/></svg></span><h3>La revisamos con calma</h3><p>Examen completo y sin apuros: peso, temperatura, piel, oídos y dientes.</p></div></li>
-<li class="stp"><span class="dot">3</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span><h3>Te explicamos todo</h3><p>Diagnóstico claro y el precio del tratamiento antes de empezar. Tú decides.</p></div></li>
-<li class="stp"><span class="dot">4</span><div class="card"><span class="em" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><h3>Seguimos contigo</h3><p>Te escribimos para saber cómo sigue y te recordamos sus próximas vacunas.</p></div></li>
+<div class="vista">
+<!-- FOTOS 2 a 5 de Toby (temporales: Unsplash) -->
+<ol class="pista">
+<li class="paso"><picture><source media="(max-width:860px)" srcset="/img/toby-llega-m.webp" width="660" height="825"><img loading="lazy" src="/img/toby-llega-d.webp" width="1000" height="1250" alt="Perro blanco sentado, esperando su turno"></picture><h3>Llega</h3><p>Entra a su hora, sin hacer cola, y abrimos su historial.</p></li>
+<li class="paso"><picture><source media="(max-width:860px)" srcset="/img/toby-revisan-m.webp" width="660" height="825"><img loading="lazy" src="/img/toby-revisan-d.webp" width="1000" height="1250" alt="Veterinario revisando a un perro negro sobre la camilla"></picture><h3>Lo revisan con calma</h3><p>Peso, temperatura, piel, oídos y dientes.</p></li>
+<li class="paso"><picture><source media="(max-width:860px)" srcset="/img/toby-explican-m.webp" width="660" height="825"><img loading="lazy" src="/img/toby-explican-d.webp" width="1000" height="1250" alt="Manos con guantes atendiendo la pata de un perro"></picture><h3>Te explican</h3><p>Qué tiene y cuánto cuesta tratarlo, antes de empezar. Tú decides.</p></li>
+<li class="paso"><picture><source media="(max-width:860px)" srcset="/img/toby-casa-m.webp" width="660" height="825"><img loading="lazy" src="/img/toby-casa-d.webp" width="1000" height="1250" alt="Dos perros contentos frente a unas flores amarillas"></picture><h3>Se va a casa</h3><p>Te escribimos para saber cómo sigue y cuándo le toca su vacuna.</p></li>
 </ol>
-<div class="stats">
-<div class="stats-head"><h3 class="rv">Huellitas en números</h3><span class="ex rv d1">Cifras de ejemplo · demo</span></div>
-<div class="nums">
-<div class="rv"><b class="cnt" data-to="3000" data-pre="+">0</b><span>mascotas atendidas</span></div>
-<div class="rv d1"><b class="cnt" data-to="98" data-suf="%">0</b><span>clientes satisfechos</span></div>
-<div class="rv d2"><b class="cnt" data-to="24" data-suf=" h">0</b><span>urgencias, todos los días</span></div>
-<div class="rv d3"><b class="cnt" data-to="8">0</b><span>años en Huánuco</span></div>
-</div>
-<p class="stats-note">Estas cifras son de ejemplo para esta página de demostración; no son datos reales de un negocio.</p>
 </div>
 </div>
 </section>
 
-<section id="nosotros" class="tint">
-<div class="wrap about">
-<div class="collage rv">
-<img class="c1" loading="lazy" src="https://images.unsplash.com/photo-1654895716780-b4664497420d?w=800&q=68&auto=format" alt="Perrito en consulta">
-<img class="c2" loading="lazy" src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=700&q=68&auto=format" alt="Gato">
-<div class="badge"><b>8</b>años en<br>Huánuco</div>
+<div class="tuya">
+<div class="ancho">
+<h2>¿Y la tuya cómo se llama?</h2>
+<form id="nombre"><div class="fila"><label>Nombre de tu mascota<input name="m" required maxlength="30" autocomplete="off" placeholder="Ej.: Luna"></label><button class="btn p">Agendar su cita</button></div></form>
 </div>
+</div>
+
+<section id="precios">
+<div class="ancho oferta">
 <div>
-<span class="kicker rv">Sobre nosotros</span>
-<h2 class="h2 rv d1">Sabemos que tu mascota es familia</h2>
-<p class="sub rv d2" style="margin-bottom:26px">Por eso la tratamos con paciencia, cariño y conocimiento. Te explicamos todo antes de cualquier tratamiento.</p>
-<ul class="check rv d2">
-<li>Veterinarios colegiados con experiencia en perros y gatos.</li>
-<li>Reservas por WhatsApp, sin colas ni esperas largas.</li>
-<li>Recordatorios de vacunas para que no se te pase ninguna fecha.</li>
-<li>Pagas con efectivo, Yape, Plin o tarjeta.</li>
+<h2>Qué hacemos y cuánto cuesta</h2>
+<p class="bajada">Toca un servicio para agendarlo.</p>
+<div class="precios">
+<a href="#citas" data-servicio="Consulta general"><span class="n">Consulta general</span><span class="d">Revisión completa, diagnóstico y tratamiento.</span><span class="v">desde <b class="grande">S/ 40</b><u>Agendar</u></span></a>
+<a href="#citas" data-servicio="Vacunas y desparasitación"><span class="n">Vacunas y desparasitación</span><span class="d">Con su carné y recordatorio por WhatsApp.</span><span class="v">desde <b class="grande">S/ 35</b><u>Agendar</u></span></a>
+<a href="#citas" data-servicio="Baño y peluquería"><span class="n">Baño y peluquería</span><span class="d">Baño medicado, corte de pelo y uñas.</span><span class="v">desde <b class="grande">S/ 30</b><u>Agendar</u></span></a>
+<a href="#citas" data-servicio="Cirugía o esterilización"><span class="n">Cirugías y esterilización</span><span class="d">Con el precio claro antes de operar.</span><span class="v">desde <b class="grande">S/ 180</b><u>Agendar</u></span></a>
+<a href="#citas" data-servicio="Laboratorio o ecografía"><span class="n">Laboratorio y ecografía</span><span class="d">Resultados el mismo día.</span><span class="v">según el examen <u>Agendar</u></span></a>
+</div>
+<p class="nota">El precio final depende del tamaño y del estado de tu mascota.</p>
+<p class="nota">También tenemos farmacia y alimentos. <a class="liga" href="https://wa.me/51900202072?text=Hola%20Huellitas%2C%20quiero%20saber%20si%20tienen%20este%20producto%3A%20%0A%0A(Mensaje%20enviado%20desde%20la%20demo%20de%20nuByte)" target="_blank" rel="noopener">Pregunta por el stock</a></p>
+</div>
+<div class="plan">
+<h3 class="grande">Plan Cachorro: su primer año completo</h3>
+<ul><li><svg aria-hidden="true"><use href="#sello"/></svg>3 vacunas y su carné</li><li><svg aria-hidden="true"><use href="#sello"/></svg>3 desparasitaciones</li><li><svg aria-hidden="true"><use href="#sello"/></svg>1 baño de regalo</li><li><svg aria-hidden="true"><use href="#sello"/></svg>Recordatorios por WhatsApp</li></ul>
+<div class="cuesta"><b class="grande">S/ 139</b><span>antes <s>S/ 165</s></span></div>
+<a class="btn" href="#citas" data-servicio="Plan Cachorro">Quiero el Plan Cachorro</a>
+</div>
+</div>
+</section>
+
+<section class="equipo" id="equipo">
+<div class="ancho">
+<h2>Quién va a atender a tu mascota</h2>
+<ul class="gente">
+<li><img loading="lazy" src="/img/eq-maria.webp" width="560" height="700" alt="Dra. María Rojas, con uniforme turquesa y brazos cruzados"><h3>Dra. María Rojas</h3><p>Médica veterinaria, CMVP (demo). Consultas y vacunas.</p></li>
+<li><img loading="lazy" src="/img/eq-carlos.webp" width="560" height="700" alt="Dr. Carlos Soto, con uniforme azul y estetoscopio"><h3>Dr. Carlos Soto</h3><p>Médico veterinario, CMVP (demo). Cirugías y urgencias.</p></li>
+<li><img loading="lazy" src="/img/eq-luis.webp" width="560" height="700" alt="Luis Paredes, groomer, con camisa oscura"><h3>Luis Paredes</h3><p>Groomer. Baño, corte de pelo y uñas.</p></li>
 </ul>
-<a class="btn btn-o rv d3" href="#citas">Reservar cita <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+</section>
+
+<section id="opiniones">
+<div class="ancho">
+<h2>4.9 de 5 en Google</h2>
+<p class="bajada">Nota y opiniones de ejemplo para esta demostración.</p>
+<blockquote class="principal"><p class="grande">“Llevé a mi perrito de urgencia un domingo en la noche y me atendieron al toque. Le explicaron todo a mi familia.”</p><cite>Andrea, <span>dueña de Rocky</span></cite></blockquote>
+<div class="otras">
+<blockquote><p>“Reservé por WhatsApp y no tuve que esperar nada. Mi gata es muy nerviosa y la trataron con mucha paciencia.”</p><cite>José, <span>dueño de Mishi</span></cite></blockquote>
+<blockquote><p>“El baño y corte quedaron perfectos. Además me mandan recordatorio de sus vacunas, ya no se me olvida.”</p><cite>Rosa, <span>dueña de Copito</span></cite></blockquote>
 </div>
 </div>
 </section>
 
-<section id="equipo">
-<div class="wrap">
-<div class="center">
-<span class="kicker rv">Equipo</span>
-<h2 class="h2 rv d1">Manos expertas y corazones grandes</h2>
-<p class="sub rv d2">Profesionales que cuidan a tu mascota como si fuera suya.</p>
-</div>
-<div class="team">
-<div class="vet rv"><div class="av"><div style="background:#E8743B"><img loading="lazy" src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=320&h=320&fit=crop&crop=faces&q=70&auto=format" alt="Foto de la Dra. María Rojas"></div></div><div class="bd"><h3>Dra. María Rojas</h3><p>Médica veterinaria · CMVP (demo)</p><div class="tags"><span>Medicina general</span><span>Vacunas</span></div></div></div>
-<div class="vet rv d1"><div class="av"><div style="background:#1E7A5A"><img loading="lazy" src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=320&h=320&fit=crop&crop=faces&q=70&auto=format" alt="Foto del Dr. Carlos Soto"></div></div><div class="bd"><h3>Dr. Carlos Soto</h3><p>Médico veterinario · CMVP (demo)</p><div class="tags"><span>Cirugía</span><span>Urgencias</span></div></div></div>
-<div class="vet rv d2"><div class="av"><div style="background:#6B7280"><img loading="lazy" src="https://images.unsplash.com/photo-1746813628069-40e23e834c37?rect=472,210,2400,2400&w=320&h=320&fit=crop&q=70&auto=format" alt="Foto de Luis Paredes, groomer"></div></div><div class="bd"><h3>Luis Paredes</h3><p>Groomer certificado</p><div class="tags"><span>Baño</span><span>Peluquería</span></div></div></div>
-</div>
-</div>
-</section>
-
-<section id="opiniones" class="tint">
-<div class="wrap">
-<div class="center">
-<span class="kicker rv">Opiniones</span>
-<h2 class="h2 rv d1">Lo que dicen las familias</h2>
-<p class="sub rv d2" style="margin-bottom:14px">Lo que dicen las familias en Google.</p><div class="gbadge rv d3" style="margin-bottom:40px"><b>4.9</b><span role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><span>96 reseñas en Google</span></div>
-</div>
-<div class="reviews">
-<div class="r rv"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Llevé a mi perrito de urgencia un domingo en la noche y me atendieron al toque. Muy amables y le explicaron todo a mi familia.”</p><div class="who"><div>A</div><span><b>Andrea</b><small>Dueña de Rocky</small></span></div></div>
-<div class="r rv d1"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Reservé por WhatsApp y no tuve que esperar nada. Mi gata es muy nerviosa y la trataron con mucha paciencia.”</p><div class="who"><div>J</div><span><b>José</b><small>Dueño de Mishi</small></span></div></div>
-<div class="r rv d2"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“El baño y corte quedaron perfectos. Además me mandan recordatorio de sus vacunas, ya no se me olvida.”</p><div class="who"><div>R</div><span><b>Rosa</b><small>Dueña de Copito</small></span></div></div>
-</div>
-<p class="note-ex">Opiniones de ejemplo para esta demostración.</p>
-</div>
-</section>
-
-<section style="padding-bottom:0">
-<div class="wrap">
-<div class="center"><span class="kicker rv">Galería</span><h2 class="h2 rv d1" style="margin-bottom:34px">Pacientes felices</h2></div>
-<div class="gal rv d2">
-<img class="big" loading="lazy" src="https://images.unsplash.com/photo-1623387641168-d9803ddd3f35?w=900&q=66&auto=format" alt="Perro y gato echados juntos en el pasto">
-<img loading="lazy" src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=600&q=66&auto=format" alt="Cachorro">
-<img loading="lazy" src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&q=66&auto=format" alt="Gato">
-<img loading="lazy" src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=600&q=66&auto=format" alt="Cachorro">
-<img loading="lazy" src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=600&q=66&auto=format" alt="Perros corriendo">
-</div>
-</div>
-</section>
-
-<section id="citas">
-<div class="wrap book">
+<section class="cita" id="citas">
+<div class="ancho dos">
 <div>
-<span class="kicker rv">Citas</span>
-<h2 class="h2 rv d1">Reserva tu cita en 1 minuto</h2>
-<p class="sub rv d2" style="margin-bottom:26px">Llena estos datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos en minutos.</p>
-<div class="info rv d3">
-<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Dirección</b>Jr. Ejemplo 123, Huánuco (dirección de muestra)</span></div>
-<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>Horario</b>Lun–Sáb: 9:00 a. m. – 8:00 p. m. · Dom: 9:00 a. m. – 1:00 p. m.<br>Urgencias: 24 horas</span></div>
-<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
+<h2 id="t-cita">¿Qué día lo traes?</h2>
+<p class="bajada">Llena los datos y se abre WhatsApp con tu cita ya escrita. Solo tienes que enviarla.</p>
+<dl class="datos">
+<div><dt>Horario</dt><dd>Lunes a sábado, 9 a. m. a 8 p. m.<br>Domingo, 9 a. m. a 1 p. m.<br>Urgencias, 24 horas</dd></div>
+<div><dt>Dirección</dt><dd>Jr. Ejemplo 123, Plaza de Armas, Huánuco (dirección de muestra)</dd></div>
+<div><dt>WhatsApp</dt><dd>999 999 999 (número de muestra)</dd></div>
+</dl>
+<details class="mapa"><summary>Ver el mapa</summary><iframe loading="lazy" title="Mapa de la Plaza de Armas de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&amp;output=embed"></iframe></details>
 </div>
+<form id="f">
+<div class="par">
+<label>Nombre de tu mascota<input name="m" id="mascota" required maxlength="30" autocomplete="off" placeholder="Ej.: Luna"></label>
+<label>Tu nombre<input name="n" required maxlength="60" autocomplete="name" placeholder="Ej.: Ana"></label>
 </div>
-<form id="f" class="rv d2">
-<h3>Datos de la cita</h3>
-<div class="row">
-<label>Tu nombre<input name="n" required placeholder="Ej.: Ana"></label>
-<label>Nombre de tu mascota<input name="m" required placeholder="Ej.: Toby"></label>
+<fieldset><legend>Tu mascota es</legend><div class="chips"><input type="radio" name="t" id="t1" value="Perro" checked><label for="t1">Perro</label><input type="radio" name="t" id="t2" value="Gato"><label for="t2">Gato</label><input type="radio" name="t" id="t3" value="Otro"><label for="t3">Otro</label></div></fieldset>
+<label>Servicio<select name="s" id="servicio"><option>Consulta general</option><option>Vacunas y desparasitación</option><option>Baño y peluquería</option><option>Cirugía o esterilización</option><option>Laboratorio o ecografía</option><option>Plan Cachorro</option></select></label>
+<div class="par">
+<label>Día<input type="date" name="d" id="dia" required></label>
+<label>Turno<select name="h" id="turno"><option value="mañana">Mañana, 9 a. m. a 1 p. m.</option><option value="tarde">Tarde, 1 p. m. a 8 p. m.</option></select></label>
 </div>
-<div><label style="margin-bottom:8px">Tu mascota es</label>
-<div class="chips"><input type="radio" name="t" id="t1" value="Perro" checked><label for="t1"><svg class="i" aria-hidden="true"><use href="#i-dog"/></svg> Perro</label><input type="radio" name="t" id="t2" value="Gato"><label for="t2"><svg class="i" aria-hidden="true"><use href="#i-cat"/></svg> Gato</label><input type="radio" name="t" id="t3" value="Otro"><label for="t3"><svg class="i" aria-hidden="true"><use href="#i-rabbit"/></svg> Otro</label></div></div>
-<label>Servicio<select name="s"><option>Consulta general</option><option>Vacunas</option><option>Desparasitación</option><option>Cirugía</option><option>Baño y peluquería</option></select></label>
-<div class="row">
-<label>Día<input type="date" name="d" required></label>
-<label>Turno<select name="h" id="turno"><option value="Mañana">Mañana (9 a. m. – 1 p. m.)</option><option value="Tarde">Tarde (1 p. m. – 8 p. m.)</option></select></label>
-</div>
-<p class="hint" id="turno-hint" aria-live="polite">¿Es una urgencia de noche? Usa el botón <b>Emergencia 24 h</b>.</p>
-<label>Comentario (opcional)<textarea name="c" rows="3" placeholder="Ej.: no quiere comer desde ayer"></textarea></label>
-<button class="btn btn-o" type="submit">Reservar cita</button>
-<p class="note">Se abre WhatsApp con tu cita ya escrita. Demo: el mensaje llega a nuByte, la agencia que creó esta página.</p>
+<p class="mini" id="aviso" aria-live="polite"></p>
+<label>Comentario <small>(opcional)</small><textarea name="c" rows="2" maxlength="400" placeholder="Ej.: se pone nerviosa con otros perros"></textarea></label>
+<label class="acepto"><input type="checkbox" name="ok" required><span>Acepto que usen estos datos para atender mi cita, según la <a href="/privacidad.html">política de privacidad</a>.</span></label>
+<button class="btn p" id="enviar">Agendar cita</button>
+<p class="mini">En esta demo, el mensaje llega a nuByte, la agencia que creó la página.</p>
 </form>
 </div>
 </section>
 
-<section class="tint">
-<div class="wrap" style="max-width:860px">
-<div class="center"><span class="kicker rv">Preguntas</span><h2 class="h2 rv d1" style="margin-bottom:34px">Preguntas frecuentes</h2></div>
-<div class="rv d2">
-<details><summary>¿Necesito cita o puedo ir sin reservar?</summary><p>Puedes venir sin cita, pero con reserva te atendemos sin esperar. Las urgencias se atienden siempre, a cualquier hora.</p></details>
-<details><summary>¿Cada cuánto debo vacunar a mi mascota?</summary><p>Depende de la edad. Los cachorros necesitan varias dosis en sus primeros meses y luego refuerzos anuales. En la consulta te damos su calendario.</p></details>
-<details><summary>¿Qué formas de pago aceptan?</summary><p>Efectivo, Yape, Plin y tarjetas de débito o crédito.</p></details>
-<details><summary>¿Atienden animales que no sean perros o gatos?</summary><p>Atendemos principalmente perros y gatos. Para otras mascotas, escríbenos por WhatsApp y te orientamos.</p></details>
+<section id="preguntas">
+<div class="ancho preg">
+<h2>Lo que más nos preguntan</h2>
+<div class="faq">
+<details><summary>¿Cuánto cuesta la consulta?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>La consulta general cuesta desde S/ 40. El precio final depende del tamaño y del estado de tu mascota, y te lo decimos antes de empezar cualquier tratamiento.</p></details>
+<details><summary>¿Necesito cita o puedo ir sin avisar?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Puedes venir sin cita. Si agendas por WhatsApp, te separamos la hora y entras sin hacer cola.</p></details>
+<details><summary>¿Atienden urgencias de noche y los domingos?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Sí, las urgencias se atienden las 24 horas, todos los días. Escríbenos por WhatsApp antes de salir para recibirte preparados.</p></details>
+<details><summary>Mi mascota se pone nerviosa, ¿qué hago?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Cuéntanoslo en el comentario de la cita. La revisamos con calma y sin apuros.</p></details>
+<details><summary>¿Cada cuánto debo vacunar a mi mascota?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Depende de la edad. Los cachorros necesitan varias dosis en sus primeros meses y después un refuerzo cada año. En la consulta te damos su calendario y te recordamos cada fecha por WhatsApp.</p></details>
+<details><summary>¿Qué incluye el Plan Cachorro?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Incluye 3 vacunas con su carné, 3 desparasitaciones, 1 baño y los recordatorios por WhatsApp. Cuesta S/ 139.</p></details>
+<details><summary>¿Cómo puedo pagar?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Con efectivo, Yape, Plin y tarjetas de débito o crédito.</p></details>
+<details><summary>¿Atienden conejos, hámsters u otras mascotas?<svg class="i" aria-hidden="true"><use href="#mas"/></svg></summary><p>Atendemos sobre todo perros y gatos. Si tienes otra mascota, escríbenos por WhatsApp y te decimos si podemos verla.</p></details>
 </div>
-<iframe class="map rv" loading="lazy" title="Mapa de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&output=embed"></iframe>
 </div>
 </section>
 
-<div class="wrap" style="margin-top:100px">
-<div class="final rv">
-<img loading="lazy" src="https://images.unsplash.com/photo-1782022491533-267c13b410bf?w=1000&q=52&auto=format" alt="Mascota feliz después de su chequeo">
-<div class="in"><h2>Tu mascota merece lo mejor</h2><p>Reserva hoy su chequeo y te recordamos sus próximas vacunas.</p><a class="btn btn-o" href="#citas">Reservar cita</a></div>
-</div>
-</div>
+<div class="cierre"><div class="ancho"><h2>¿Le toca vacuna? Tráelo esta semana.</h2><a class="btn p" href="#citas" data-servicio="Vacunas y desparasitación">Agendar cita</a></div></div>
+</main>
 
 <footer>
-<div class="wrap">
-<div class="cols">
-<div><h4><svg class="i" aria-hidden="true"><use href="#i-paw"/></svg> Huellitas</h4>Veterinaria en Huánuco.<br>Cuidamos a tu mascota como familia.</div>
-<div><h4>Servicios</h4><a href="#servicios">Consultas</a><br><a href="#servicios">Vacunas</a><br><a href="#servicios">Peluquería</a></div>
-<div><h4>Horario</h4>Lun–Sáb: 9 a. m. – 8 p. m.<br>Dom: 9 a. m. – 1 p. m.<br>Urgencias 24 h</div>
-<div><h4>Contacto</h4>Jr. Ejemplo 123, Huánuco<br>WhatsApp 999 999 999 (número de muestra)</div>
+<div class="ancho">
+<div class="pie">
+<div><b>Veterinaria Huellitas</b><br>Jr. Ejemplo 123, Plaza de Armas, Huánuco (dirección de muestra)</div>
+<div>Lunes a sábado, 9 a. m. a 8 p. m.<br>Domingo, 9 a. m. a 1 p. m.<br>Urgencias, 24 horas</div>
+<div class="ligas"><a class="liga" href="/privacidad.html">Política de privacidad</a><a class="liga" href="#libro" role="button" aria-haspopup="dialog" data-lr>Libro de Reclamaciones</a></div>
 </div>
-<div class="credit"><a href="#libro-de-reclamaciones" role="button" aria-haspopup="dialog" data-lr><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> Libro de reclamaciones</a> Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">nuByte</a> · Agencia digital</div>
+<p class="credito">Página de demostración con un negocio inventado. Fotos: Unsplash. Hecha por <a href="https://denis-tumbay-web.vercel.app">nuByte, agencia digital</a></p>
 </div>
 </footer>
 
-<a class="sos" href="tel:+51999999999" aria-label="Llamar por emergencia (número de muestra)"><svg class="i" aria-hidden="true"><use href="#i-siren"/></svg> Emergencia 24 h</a>
-<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Veterinaria%20Huellitas%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">
-<svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.300-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
-</a>
+<div class="abajo no" id="abajo"><a class="btn p" href="#citas">Agendar cita</a><a class="btn u" target="_blank" rel="noopener" href="https://wa.me/51900202072?text=URGENCIA%3A%20mi%20mascota%20necesita%20atenci%C3%B3n%20ahora.%20%C2%BFPueden%20recibirnos%3F%0A%0A(Mensaje%20enviado%20desde%20la%20demo%20de%20nuByte)">Urgencia</a></div>
+
+<dialog class="lr" id="libro" aria-labelledby="t-libro"><h2 id="t-libro">Libro de Reclamaciones</h2><p>Aquí va el Libro de Reclamaciones virtual de tu negocio. Lo enlazamos en tu página real.</p><form method="dialog"><button class="btn">Entendido</button></form></dialog>
 
 <script>
-/* hora de Perú (America/Lima, UTC-5 todo el año) sin importar la zona del aparato */
-function lima(){var d=new Date();return new Date(d.getTime()+(d.getTimezoneOffset()-300)*60000)}
-function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
-var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+(() => {
+'use strict';
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 
-// navbar: se fija, cambia de fondo y se achica al bajar
-var hd=document.getElementById('hd'),bar=document.querySelector('.demo-bar');
-function navState(){hd.classList.toggle('fix',scrollY>=bar.offsetHeight);document.body.classList.toggle('flt',scrollY>innerHeight*.35)}
+/* ---- horario real, siempre con la hora de Perú (UTC-5 todo el año) ---- */
+const ABRE = 9, cierra = d => d.getDay() === 0 ? 13 : 20;   // el domingo, hasta la 1 p. m.
+const lima = () => { const d = new Date(); return new Date(d.getTime() + (d.getTimezoneOffset() - 300) * 60000); };
+const estado = d => {
+  const h = d.getHours(), c = cierra(d);
+  if (h < ABRE) return 'Cerrado ahora. Abrimos hoy a las 9 a. m.';
+  if (h >= c) return 'Cerrado ahora. Abrimos mañana a las 9 a. m.';
+  return c === 13 ? 'Abierto ahora, hasta la 1 p. m.' : 'Abierto ahora, hasta las 8 p. m.';
+};
+const pintar = () => { $('#estado').textContent = estado(lima()); };
+pintar();
+setInterval(pintar, 60000);
 
-// menú de celular
-var bg=document.getElementById('burger'),mn=document.getElementById('mnav');
-function menu(v){bg.setAttribute('aria-expanded',v);bg.setAttribute('aria-label',v?'Cerrar menú':'Abrir menú');hd.classList.toggle('menu-on',v);document.body.classList.toggle('lock',v);
-if(v){mn.hidden=false;requestAnimationFrame(function(){mn.classList.add('on')});setTimeout(function(){mn.querySelector('a').focus()},60)}
-else{mn.classList.remove('on');setTimeout(function(){if(!mn.classList.contains('on'))mn.hidden=true},300)}}
-bg.onclick=function(){menu(bg.getAttribute('aria-expanded')!=='true')};
-mn.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape'&&bg.getAttribute('aria-expanded')==='true'){menu(false);bg.focus()}});
-addEventListener('resize',function(){if(innerWidth>960&&bg.getAttribute('aria-expanded')==='true')menu(false)});
+/* ---- menú de celular ---- */
+const abre = $('.abre'), menu = $('#menu');
+const ver = v => {
+  if (v) menu.style.top = $('header').getBoundingClientRect().bottom + 'px';
+  abre.setAttribute('aria-expanded', v);
+  abre.textContent = v ? 'Cerrar' : 'Menú';
+  menu.classList.toggle('ve', v);
+  document.body.classList.toggle('quieta', v);
+};
+abre.addEventListener('click', () => ver(!menu.classList.contains('ve')));
+menu.addEventListener('click', e => { if (e.target.closest('a')) ver(false); });
+addEventListener('keydown', e => { if (e.key === 'Escape' && menu.classList.contains('ve')) { ver(false); abre.focus(); } });
+matchMedia('(min-width:861px)').addEventListener('change', () => ver(false));
 
-// pasos de la consulta: la línea se llena al bajar
-var st=document.getElementById('steps'),stp=st.querySelectorAll('.stp');
-function stepsState(){
-var p;if(reduce){p=1}else{var r=st.getBoundingClientRect();p=Math.min(1,Math.max(0,(innerHeight*.72-r.top)/(r.height*.85)))}
-st.style.setProperty('--p',p.toFixed(3));
-stp.forEach(function(s,i){s.classList.toggle('on',p>=i/(stp.length-1)-.02)})}
+/* ---- la primera visita: "carrusel con scroll, avanza" del Kit 300, solo esa parte ---- */
+const sec = $('#visita'), fijo = $('.fijo'), vista = $('.vista'), pista = $('.pista');
+const sellos = $$('.sellos li');
+let p = -1, ancho = 0, pedido = 0, antes = 0;
+const tic = t => {
+  const dt = Math.min(64, t - antes || 16);
+  antes = t; pedido = 0;
+  if (quieto.matches) { pista.style.transform = ''; return; }
+  const r = sec.getBoundingClientRect();
+  const meta = Math.min(1, Math.max(0, -r.top / (r.height - fijo.offsetHeight || 1)));
+  if (meta !== p) {
+    p = p < 0 || Math.abs(meta - p) < .0005 ? meta : p + (meta - p) * (1 - Math.exp(-dt / 80));
+    pista.style.transform = `translateX(${-p * ancho}px)`;
+  }
+  const llego = r.top < innerHeight * .4, paso = Math.round(p * (sellos.length - 1));
+  sellos.forEach((s, i) => s.classList.toggle('ya', llego && i <= paso));
+  if (p !== meta) pedir(); else antes = 0;
+};
+const pedir = () => { pedido ||= requestAnimationFrame(tic); };
+const medir = () => { ancho = Math.max(0, pista.offsetWidth - vista.clientWidth); p = -1; pedir(); };
+addEventListener('scroll', pedir, { passive: true });
+new ResizeObserver(medir).observe(vista);
+quieto.addEventListener('change', medir);
 
-var ticking=false;
-addEventListener('scroll',function(){if(ticking)return;ticking=true;requestAnimationFrame(function(){navState();stepsState();ticking=false})},{passive:true});
-addEventListener('resize',stepsState);
-navState();stepsState();
-
-// aparición suave al hacer scroll
-var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
-document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
-/* respaldo: mostrar de inmediato lo que ya está en pantalla al cargar */
-function revealVisible(){document.querySelectorAll('.rv:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<innerHeight&&r.bottom>0)el.classList.add('in')})}
-requestAnimationFrame(revealVisible);addEventListener('load',revealVisible);
-
-// contadores (cifras de ejemplo de la demo)
-function fin(el){el.textContent=(el.dataset.pre||'')+(+el.dataset.to).toLocaleString('es-PE')+(el.dataset.suf||'')}
-var co=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var el=e.target,to=+el.dataset.to,t0=null;co.unobserve(el);
-if(reduce){fin(el);return}
-function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1),v=Math.round(to*(1-Math.pow(1-p,3)));el.textContent=(el.dataset.pre||'')+v.toLocaleString('es-PE')+(el.dataset.suf||'');if(p<1)requestAnimationFrame(step)}
-requestAnimationFrame(step)})},{threshold:.5});
-document.querySelectorAll('.cnt').forEach(function(el){co.observe(el)});
-
-// fecha bonita
-var dias=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'],meses=['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
-function bonita(s){var p=s.split('-'),d=new Date(+p[0],+p[1]-1,+p[2]);return dias[d.getDay()]+' '+d.getDate()+' de '+meses[d.getMonth()]}
-
-document.getElementById('f').addEventListener('submit',function(e){
-e.preventDefault();
-var d=new FormData(this);
-var msg='Hola Huellitas, quiero reservar una cita.\n'+
-'*Nombre:* '+d.get('n')+'\n'+
-'*Mascota:* '+d.get('m')+' ('+d.get('t')+')\n'+
-'*Servicio:* '+d.get('s')+'\n'+
-'*Día:* '+bonita(d.get('d'))+', turno '+d.get('h').toLowerCase()+
-(d.get('c')?'\n*Comentario:* '+d.get('c'):'')+
-'\n\n(Mensaje enviado desde la demo de nuByte)';
-window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
+/* ---- barra de abajo: se esconde si ya hay un botón de cita en pantalla ---- */
+const barra = $('#abajo'), viendo = new Set();
+const io = new IntersectionObserver(es => {
+  es.forEach(e => e.isIntersecting ? viendo.add(e.target) : viendo.delete(e.target));
+  barra.classList.toggle('no', viendo.size > 0);
 });
-// turnos: el domingo solo hay turno mañana (cerramos a la 1 p. m.)
-var dIn=document.querySelector('input[type=date]'),tSel=document.getElementById('turno'),tHint=document.getElementById('turno-hint'),tTxt=tHint.innerHTML;
-dIn.addEventListener('change',function(){var dom=!!dIn.value&&bonita(dIn.value).indexOf('domingo')===0;tSel.options[1].disabled=dom;if(dom)tSel.value='Mañana';
-tHint.innerHTML=(dom?'Los domingos atendemos solo en la mañana. ':'')+tTxt});
-var hoy=lima();document.querySelector('input[type=date]').min=hoy.getFullYear()+'-'+('0'+(hoy.getMonth()+1)).slice(-2)+'-'+('0'+hoy.getDate()).slice(-2);
-</script>
-<script>
-if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
-/* Libro de reclamaciones: aviso de demo */
-document.addEventListener('click',function(e){var a=e.target.closest('[data-lr]');if(!a)return;e.preventDefault();var lr=document.getElementById('libro-de-reclamaciones');if(lr.showModal)lr.showModal();else alert(lr.querySelector('p').textContent)});
-document.addEventListener('click',function(e){if(e.target.id==='libro-de-reclamaciones')e.target.close()});
-/* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
-(function(){
-var H=function(){var s=document.querySelector('section');return parseFloat(s&&getComputedStyle(s).scrollMarginTop)||64};
-function ir(el){var beh=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',n=0,last=-1,quieto=0,t0=Date.now();
-function y(){var m=Math.max(parseFloat(getComputedStyle(el).scrollMarginTop)||0,H());return Math.max(0,Math.round(el.getBoundingClientRect().top+scrollY-m))}
-scrollTo({top:y(),behavior:beh});
-var t=setInterval(function(){if(Math.abs(scrollY-last)<1){if(++quieto>=2){if(Math.abs(y()-scrollY)>3&&n<5){n++;quieto=0;scrollTo({top:y(),behavior:beh})}else clearInterval(t)}}else quieto=0;last=scrollY;if(Date.now()-t0>7000)clearInterval(t)},120)}
-document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;var el;try{el=document.querySelector(id)}catch(_){return}if(!el)return;e.preventDefault();history.pushState(null,'',id);requestAnimationFrame(function(){ir(el)})});
+['#principal', '#nombre', '#f', '.cierre'].forEach(s => io.observe($(s)));
+
+/* ---- cita ---- */
+const f = $('#f'), dia = $('#dia'), turno = $('#turno'), aviso = $('#aviso'), mascota = $('#mascota');
+const dos = n => String(n).padStart(2, '0');
+const ymd = d => `${d.getFullYear()}-${dos(d.getMonth() + 1)}-${dos(d.getDate())}`;
+const leer = s => { const [a, m, d] = s.split('-').map(Number); return new Date(a, m - 1, d); };
+const titulo = () => { const n = mascota.value.trim(); $('#t-cita').textContent = n ? `¿Qué día traes a ${n}?` : '¿Qué día lo traes?'; };
+const turnos = () => {
+  const hoy = lima(), min = new Date(hoy), max = new Date(hoy);
+  if (hoy.getHours() >= cierra(hoy)) min.setDate(min.getDate() + 1);
+  max.setMonth(max.getMonth() + 6);
+  dia.min = ymd(min);
+  dia.max = ymd(max);
+  const [manana, tarde] = turno.options;
+  const domingo = !!dia.value && leer(dia.value).getDay() === 0;
+  manana.disabled = dia.value === ymd(hoy) && hoy.getHours() >= 13;
+  tarde.disabled = domingo;
+  if (domingo) turno.value = 'mañana'; else if (manana.disabled) turno.value = 'tarde';
+  aviso.textContent = domingo ? 'Los domingos atendemos solo en la mañana.' : manana.disabled ? 'Para hoy solo queda el turno de la tarde.' : '';
+  aviso.hidden = !aviso.textContent;
+};
+turnos();
+dia.addEventListener('change', turnos);
+dia.addEventListener('focus', turnos);
+mascota.addEventListener('input', titulo);
+// un nombre con solo espacios no vale
+$$('input[name=m],input[name=n]').forEach(c => c.addEventListener('input', () => c.setCustomValidity(c.value && !c.value.trim() ? 'Escribe un nombre.' : '')));
+$('#nombre').addEventListener('submit', e => {
+  e.preventDefault();
+  mascota.value = e.target.elements.m.value.trim();
+  mascota.setCustomValidity('');
+  titulo();
+  $('#citas').scrollIntoView();
+});
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-servicio]');
+  if (a) $('#servicio').value = a.dataset.servicio;
+});
+f.addEventListener('submit', e => {
+  e.preventDefault();
+  const b = $('#enviar');
+  if (b.disabled) return;
+  const d = new FormData(f), v = k => String(d.get(k) || '').trim();
+  const cuando = new Intl.DateTimeFormat('es-PE', { weekday: 'long', day: 'numeric', month: 'long' }).format(leer(v('d')));
+  const msg = [
+    'Hola Huellitas, quiero agendar una cita.',
+    `*Mascota:* ${v('m')} (${v('t')})`,
+    `*Servicio:* ${v('s')}`,
+    `*Día:* ${cuando}, turno ${v('h')}`,
+    `*Mi nombre:* ${v('n')}`,
+    ...(v('c') ? [`*Comentario:* ${v('c')}`] : []),
+    '', 'Acepté la política de privacidad.', '(Mensaje enviado desde la demo de nuByte)'
+  ].join('\n');
+  b.disabled = true;
+  b.textContent = 'Abriendo WhatsApp…';
+  setTimeout(() => { b.disabled = false; b.textContent = 'Agendar cita'; }, 2500);
+  const url = 'https://wa.me/51900202072?text=' + encodeURIComponent(msg);
+  const w = window.open(url, '_blank');
+  if (w) w.opener = null; else location.href = url;   // TikTok y Facebook suelen bloquear ventanas nuevas
+});
+
+/* ---- Libro de Reclamaciones (aviso de demo) ---- */
+const libro = $('#libro');
+$('[data-lr]').addEventListener('click', e => { e.preventDefault(); libro.showModal(); });
+libro.addEventListener('click', e => { if (e.target === libro) libro.close(); });
+
+window.huellitas = { estado };   // para probar el horario desde la consola
 })();
 </script>
-<dialog class="lr" id="libro-de-reclamaciones" aria-labelledby="lrT"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div><h3 id="lrT">Libro de reclamaciones</h3><p>Aquí va el Libro de reclamaciones virtual de tu negocio. Lo incluimos en tu página real.</p><form method="dialog"><button>Entendido</button></form></dialog>
 </body>
 </html>
